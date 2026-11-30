@@ -17,3 +17,6 @@ pnpm-debug.log*
 .idea
 .vercel
 *.tsbuildinfo
+
+# КОМУС: исходники фото (тяжёлые, не в Git)
+komus-2026/final/raw/
