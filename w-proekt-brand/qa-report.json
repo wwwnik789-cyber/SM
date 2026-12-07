@@ -1,0 +1,594 @@
+{
+  "project": "W-ПРОЕКТ",
+  "checks": {
+    "svg_count_40_including_overview": {
+      "ok": true,
+      "detail": 40
+    },
+    "svg_numbering_00_39": {
+      "ok": true,
+      "detail": null
+    },
+    "svg_xml_parse_and_viewbox": {
+      "ok": true,
+      "detail": []
+    },
+    "svg_no_duplicate_ids": {
+      "ok": true,
+      "detail": []
+    },
+    "svg_internal_references_resolve": {
+      "ok": true,
+      "detail": []
+    },
+    "svg_text_outlined_no_live_text": {
+      "ok": true,
+      "detail": []
+    },
+    "svg_no_external_assets": {
+      "ok": true,
+      "detail": []
+    },
+    "required_carriers_present": {
+      "ok": true,
+      "detail": []
+    },
+    "vectorization_agreement_above_99_5_percent": {
+      "ok": true,
+      "detail": {
+        "overall_pixel_agreement": 0.9959612031386225,
+        "classes": {
+          "navy": {
+            "iou": 0.9903978996924897,
+            "recall": 0.9917359060075946,
+            "precision": 0.9986396169684293
+          },
+          "cyan": {
+            "iou": 0.9426811880713609,
+            "recall": 0.9616108530921536,
+            "precision": 0.9795448320509947
+          },
+          "white": {
+            "iou": 0.9962307747165237,
+            "recall": 0.9996364822935391,
+            "precision": 0.9965918192246888
+          }
+        }
+      }
+    },
+    "seamless_10-pattern-w-dark-seamless.svg": {
+      "ok": true,
+      "detail": {
+        "horizontal_edge_mean": 0.0,
+        "vertical_edge_mean": 0.0,
+        "internal_dx": 0.4274698571693563,
+        "internal_dy": 0.24805787423483583,
+        "horizontal_ratio": 0.0,
+        "vertical_ratio": 0.0
+      }
+    },
+    "seamless_11-pattern-w-light-seamless.svg": {
+      "ok": true,
+      "detail": {
+        "horizontal_edge_mean": 0.0,
+        "vertical_edge_mean": 0.0,
+        "internal_dx": 0.3886050825449824,
+        "internal_dy": 0.21884437024670747,
+        "horizontal_ratio": 0.0,
+        "vertical_ratio": 0.0
+      }
+    },
+    "seamless_12-pattern-w-ribbon-seamless.svg": {
+      "ok": true,
+      "detail": {
+        "horizontal_edge_mean": 0.006666666666666667,
+        "vertical_edge_mean": 0.006666666666666667,
+        "internal_dx": 0.4376572064552031,
+        "internal_dy": 0.26217770358004083,
+        "horizontal_ratio": 0.015232621714750722,
+        "vertical_ratio": 0.025428045846894013
+      }
+    },
+    "raster_export_count_24_png": {
+      "ok": true,
+      "detail": 24
+    },
+    "favicon_ico_count_1": {
+      "ok": true,
+      "detail": 1
+    },
+    "raster_files_open": {
+      "ok": true,
+      "detail": {
+        "email-signature-1200x400.png": {
+          "format": "PNG",
+          "size": [
+            1200,
+            400
+          ]
+        },
+        "email-signature-600x200.png": {
+          "format": "PNG",
+          "size": [
+            600,
+            200
+          ]
+        },
+        "pinterest-avatar-1000.png": {
+          "format": "PNG",
+          "size": [
+            1000,
+            1000
+          ]
+        },
+        "pinterest-avatar-512.png": {
+          "format": "PNG",
+          "size": [
+            512,
+            512
+          ]
+        },
+        "pinterest-board-design-600.png": {
+          "format": "PNG",
+          "size": [
+            600,
+            600
+          ]
+        },
+        "pinterest-board-ideas-600.png": {
+          "format": "PNG",
+          "size": [
+            600,
+            600
+          ]
+        },
+        "pinterest-board-projects-600.png": {
+          "format": "PNG",
+          "size": [
+            600,
+            600
+          ]
+        },
+        "pinterest-board-realization-600.png": {
+          "format": "PNG",
+          "size": [
+            600,
+            600
+          ]
+        },
+        "pinterest-cover-1600x900.png": {
+          "format": "PNG",
+          "size": [
+            1600,
+            900
+          ]
+        },
+        "pinterest-idea-pin-1080x1920.png": {
+          "format": "PNG",
+          "size": [
+            1080,
+            1920
+          ]
+        },
+        "pinterest-pin-1000x1500.png": {
+          "format": "PNG",
+          "size": [
+            1000,
+            1500
+          ]
+        },
+        "vk-avatar-1000.png": {
+          "format": "PNG",
+          "size": [
+            1000,
+            1000
+          ]
+        },
+        "vk-avatar-512.png": {
+          "format": "PNG",
+          "size": [
+            512,
+            512
+          ]
+        },
+        "vk-cover-1590x530.png": {
+          "format": "PNG",
+          "size": [
+            1590,
+            530
+          ]
+        },
+        "vk-cover-safe-zone-1196x400.png": {
+          "format": "PNG",
+          "size": [
+            1196,
+            400
+          ]
+        },
+        "vk-post-1080x1080.png": {
+          "format": "PNG",
+          "size": [
+            1080,
+            1080
+          ]
+        },
+        "vk-story-1080x1920.png": {
+          "format": "PNG",
+          "size": [
+            1080,
+            1920
+          ]
+        },
+        "website-apple-touch-icon-180.png": {
+          "format": "PNG",
+          "size": [
+            180,
+            180
+          ]
+        },
+        "website-favicon-192.png": {
+          "format": "PNG",
+          "size": [
+            192,
+            192
+          ]
+        },
+        "website-favicon-512.png": {
+          "format": "PNG",
+          "size": [
+            512,
+            512
+          ]
+        },
+        "website-home-desktop-1440x1760.png": {
+          "format": "PNG",
+          "size": [
+            1440,
+            1760
+          ]
+        },
+        "website-home-mobile-390x844.png": {
+          "format": "PNG",
+          "size": [
+            390,
+            844
+          ]
+        },
+        "website-home-mobile-780x1688@2x.png": {
+          "format": "PNG",
+          "size": [
+            780,
+            1688
+          ]
+        },
+        "website-og-1200x630.png": {
+          "format": "PNG",
+          "size": [
+            1200,
+            630
+          ]
+        },
+        "website-favicon.ico": {
+          "format": "ICO",
+          "size": [
+            256,
+            256
+          ]
+        }
+      }
+    },
+    "favicon_ico_multisize": {
+      "ok": true,
+      "detail": [
+        [
+          16,
+          16
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          48,
+          48
+        ],
+        [
+          64,
+          64
+        ],
+        [
+          128,
+          128
+        ],
+        [
+          256,
+          256
+        ]
+      ]
+    },
+    "preview_count_40": {
+      "ok": true,
+      "detail": 40
+    },
+    "physical_dimensions_20-stand-backdrop-5x3.svg": {
+      "ok": true,
+      "detail": [
+        "1500mm",
+        "900mm"
+      ]
+    },
+    "physical_dimensions_21-rollup-banner-85x200.svg": {
+      "ok": true,
+      "detail": [
+        "850mm",
+        "2000mm"
+      ]
+    },
+    "physical_dimensions_22-presswall-step-repeat.svg": {
+      "ok": true,
+      "detail": [
+        "1200mm",
+        "800mm"
+      ]
+    },
+    "physical_dimensions_23-cnc-signage-contours.svg": {
+      "ok": true,
+      "detail": [
+        "1000mm",
+        "600mm"
+      ]
+    },
+    "physical_dimensions_10-pattern-w-dark-seamless.svg": {
+      "ok": true,
+      "detail": [
+        "600mm",
+        "600mm"
+      ]
+    },
+    "physical_dimensions_11-pattern-w-light-seamless.svg": {
+      "ok": true,
+      "detail": [
+        "600mm",
+        "600mm"
+      ]
+    },
+    "physical_dimensions_12-pattern-w-ribbon-seamless.svg": {
+      "ok": true,
+      "detail": [
+        "600mm",
+        "600mm"
+      ]
+    }
+  },
+  "warnings": [],
+  "vectorization": {
+    "overall_pixel_agreement": 0.9959612031386225,
+    "classes": {
+      "navy": {
+        "iou": 0.9903978996924897,
+        "recall": 0.9917359060075946,
+        "precision": 0.9986396169684293
+      },
+      "cyan": {
+        "iou": 0.9426811880713609,
+        "recall": 0.9616108530921536,
+        "precision": 0.9795448320509947
+      },
+      "white": {
+        "iou": 0.9962307747165237,
+        "recall": 0.9996364822935391,
+        "precision": 0.9965918192246888
+      }
+    }
+  },
+  "seams": {
+    "10-pattern-w-dark-seamless.svg": {
+      "horizontal_edge_mean": 0.0,
+      "vertical_edge_mean": 0.0,
+      "internal_dx": 0.4274698571693563,
+      "internal_dy": 0.24805787423483583,
+      "horizontal_ratio": 0.0,
+      "vertical_ratio": 0.0
+    },
+    "11-pattern-w-light-seamless.svg": {
+      "horizontal_edge_mean": 0.0,
+      "vertical_edge_mean": 0.0,
+      "internal_dx": 0.3886050825449824,
+      "internal_dy": 0.21884437024670747,
+      "horizontal_ratio": 0.0,
+      "vertical_ratio": 0.0
+    },
+    "12-pattern-w-ribbon-seamless.svg": {
+      "horizontal_edge_mean": 0.006666666666666667,
+      "vertical_edge_mean": 0.006666666666666667,
+      "internal_dx": 0.4376572064552031,
+      "internal_dy": 0.26217770358004083,
+      "horizontal_ratio": 0.015232621714750722,
+      "vertical_ratio": 0.025428045846894013
+    }
+  },
+  "raster": {
+    "email-signature-1200x400.png": {
+      "format": "PNG",
+      "size": [
+        1200,
+        400
+      ]
+    },
+    "email-signature-600x200.png": {
+      "format": "PNG",
+      "size": [
+        600,
+        200
+      ]
+    },
+    "pinterest-avatar-1000.png": {
+      "format": "PNG",
+      "size": [
+        1000,
+        1000
+      ]
+    },
+    "pinterest-avatar-512.png": {
+      "format": "PNG",
+      "size": [
+        512,
+        512
+      ]
+    },
+    "pinterest-board-design-600.png": {
+      "format": "PNG",
+      "size": [
+        600,
+        600
+      ]
+    },
+    "pinterest-board-ideas-600.png": {
+      "format": "PNG",
+      "size": [
+        600,
+        600
+      ]
+    },
+    "pinterest-board-projects-600.png": {
+      "format": "PNG",
+      "size": [
+        600,
+        600
+      ]
+    },
+    "pinterest-board-realization-600.png": {
+      "format": "PNG",
+      "size": [
+        600,
+        600
+      ]
+    },
+    "pinterest-cover-1600x900.png": {
+      "format": "PNG",
+      "size": [
+        1600,
+        900
+      ]
+    },
+    "pinterest-idea-pin-1080x1920.png": {
+      "format": "PNG",
+      "size": [
+        1080,
+        1920
+      ]
+    },
+    "pinterest-pin-1000x1500.png": {
+      "format": "PNG",
+      "size": [
+        1000,
+        1500
+      ]
+    },
+    "vk-avatar-1000.png": {
+      "format": "PNG",
+      "size": [
+        1000,
+        1000
+      ]
+    },
+    "vk-avatar-512.png": {
+      "format": "PNG",
+      "size": [
+        512,
+        512
+      ]
+    },
+    "vk-cover-1590x530.png": {
+      "format": "PNG",
+      "size": [
+        1590,
+        530
+      ]
+    },
+    "vk-cover-safe-zone-1196x400.png": {
+      "format": "PNG",
+      "size": [
+        1196,
+        400
+      ]
+    },
+    "vk-post-1080x1080.png": {
+      "format": "PNG",
+      "size": [
+        1080,
+        1080
+      ]
+    },
+    "vk-story-1080x1920.png": {
+      "format": "PNG",
+      "size": [
+        1080,
+        1920
+      ]
+    },
+    "website-apple-touch-icon-180.png": {
+      "format": "PNG",
+      "size": [
+        180,
+        180
+      ]
+    },
+    "website-favicon-192.png": {
+      "format": "PNG",
+      "size": [
+        192,
+        192
+      ]
+    },
+    "website-favicon-512.png": {
+      "format": "PNG",
+      "size": [
+        512,
+        512
+      ]
+    },
+    "website-home-desktop-1440x1760.png": {
+      "format": "PNG",
+      "size": [
+        1440,
+        1760
+      ]
+    },
+    "website-home-mobile-390x844.png": {
+      "format": "PNG",
+      "size": [
+        390,
+        844
+      ]
+    },
+    "website-home-mobile-780x1688@2x.png": {
+      "format": "PNG",
+      "size": [
+        780,
+        1688
+      ]
+    },
+    "website-og-1200x630.png": {
+      "format": "PNG",
+      "size": [
+        1200,
+        630
+      ]
+    },
+    "website-favicon.ico": {
+      "format": "ICO",
+      "size": [
+        256,
+        256
+      ]
+    }
+  },
+  "summary": {
+    "svg": 40,
+    "png": 24,
+    "ico": 1,
+    "previews": 40,
+    "failed_checks": 0
+  }
+}

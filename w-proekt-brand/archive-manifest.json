@@ -1,0 +1,45 @@
+{
+  "project": "W-ПРОЕКТ",
+  "archives": [
+    {
+      "file": "w-proekt-logos-vector.zip",
+      "url": "https://raw.githubusercontent.com/wwwnik789-cyber/SM/arena/b5949c73-sm/w-proekt-brand/w-proekt-logos-vector.zip",
+      "bytes": 1158890,
+      "files": 16,
+      "sha256": "f9b87a0459f1fe32d695b441c508bdec5293ed89717919be39a19b2f8a4ecc18",
+      "testzip": "OK"
+    },
+    {
+      "file": "w-proekt-patterns-icons.zip",
+      "url": "https://raw.githubusercontent.com/wwwnik789-cyber/SM/arena/b5949c73-sm/w-proekt-brand/w-proekt-patterns-icons.zip",
+      "bytes": 44019,
+      "files": 6,
+      "sha256": "a59fa59236e71a86a613f478e04db4638fe1528c1c3b54f81e03c88ab4750c3e",
+      "testzip": "OK"
+    },
+    {
+      "file": "w-proekt-print-production.zip",
+      "url": "https://raw.githubusercontent.com/wwwnik789-cyber/SM/arena/b5949c73-sm/w-proekt-brand/w-proekt-print-production.zip",
+      "bytes": 241326,
+      "files": 13,
+      "sha256": "5f3a1a302b355148e3cbdf7398ad3bd6e151562c9156093681d141b32b4cc472",
+      "testzip": "OK"
+    },
+    {
+      "file": "w-proekt-social-web-brand.zip",
+      "url": "https://raw.githubusercontent.com/wwwnik789-cyber/SM/arena/b5949c73-sm/w-proekt-brand/w-proekt-social-web-brand.zip",
+      "bytes": 2933089,
+      "files": 57,
+      "sha256": "5f0dfcea05bcc913c2e2a3a84b6a935c1a371662988a741b7014c66fafc1cfb5",
+      "testzip": "OK"
+    },
+    {
+      "file": "w-proekt-brand-all.zip",
+      "url": "https://raw.githubusercontent.com/wwwnik789-cyber/SM/arena/b5949c73-sm/w-proekt-brand/w-proekt-brand-all.zip",
+      "bytes": 5124096,
+      "files": 111,
+      "sha256": "1f83a3342b5f47f0fc65f503a6df76f03cfcd87f0886fb7b0d24655a84f0588d",
+      "testzip": "OK"
+    }
+  ]
+}

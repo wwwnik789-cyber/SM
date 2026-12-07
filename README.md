@@ -56,3 +56,12 @@ public/media/  изображения проектов
 ```
 
 Тексты и структура адаптированы с исходного сайта sm-production.ru. Изображения — сгенерированные визуальные заглушки в фирменной стилистике.
+
+## Бренд-кит W-ПРОЕКТ
+
+В каталоге [`w-proekt-brand/`](w-proekt-brand/) собрана отдельная айдентика **W-ПРОЕКТ** на основе приложенного логотипа: 40 SVG (включая обзор), 24 PNG + ICO, исходный JPEG, превью, QA и пять архивов.
+
+- [Скачать полный бренд-кит W-ПРОЕКТ (ZIP)](https://raw.githubusercontent.com/wwwnik789-cyber/SM/arena/b5949c73-sm/w-proekt-brand/w-proekt-brand-all.zip)
+- [README и состав комплекта](w-proekt-brand/README.md)
+- [Мастер-логотипы (ZIP)](https://raw.githubusercontent.com/wwwnik789-cyber/SM/arena/b5949c73-sm/w-proekt-brand/w-proekt-logos-vector.zip)
+- [Social / Web (ZIP)](https://raw.githubusercontent.com/wwwnik789-cyber/SM/arena/b5949c73-sm/w-proekt-brand/w-proekt-social-web-brand.zip)
