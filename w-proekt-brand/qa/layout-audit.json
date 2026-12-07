@@ -1,0 +1,497 @@
+{
+  "status": "PASS",
+  "checks": {
+    "logo_integrity_master_cards_count": {
+      "pass": true,
+      "detail": 4
+    },
+    "logo_integrity_master_cards_inside_canvas": {
+      "pass": true,
+      "detail": [
+        [
+          60.0,
+          160.0,
+          420,
+          250
+        ],
+        [
+          520.0,
+          160.0,
+          420,
+          250
+        ],
+        [
+          980.0,
+          160.0,
+          420,
+          250
+        ],
+        [
+          1440.0,
+          160.0,
+          420,
+          250
+        ]
+      ]
+    },
+    "logo_integrity_master_cards_no_card_overlap": {
+      "pass": true,
+      "detail": []
+    },
+    "logo_integrity_master_cards_balanced_rows": {
+      "pass": true,
+      "detail": [
+        4
+      ]
+    },
+    "vol2_overview_cards_count": {
+      "pass": true,
+      "detail": 10
+    },
+    "vol2_overview_cards_inside_canvas": {
+      "pass": true,
+      "detail": [
+        [
+          60.0,
+          166.0,
+          336,
+          470
+        ],
+        [
+          60.0,
+          666.0,
+          336,
+          470
+        ],
+        [
+          426.0,
+          166.0,
+          336,
+          470
+        ],
+        [
+          426.0,
+          666.0,
+          336,
+          470
+        ],
+        [
+          792.0,
+          166.0,
+          336,
+          470
+        ],
+        [
+          792.0,
+          666.0,
+          336,
+          470
+        ],
+        [
+          1158.0,
+          166.0,
+          336,
+          470
+        ],
+        [
+          1158.0,
+          666.0,
+          336,
+          470
+        ],
+        [
+          1524.0,
+          166.0,
+          336,
+          470
+        ],
+        [
+          1524.0,
+          666.0,
+          336,
+          470
+        ]
+      ]
+    },
+    "vol2_overview_cards_no_card_overlap": {
+      "pass": true,
+      "detail": []
+    },
+    "vol2_overview_cards_balanced_rows": {
+      "pass": true,
+      "detail": [
+        5,
+        5
+      ]
+    },
+    "vol2_footer_clearance": {
+      "pass": true,
+      "detail": {
+        "rows": [
+          5,
+          5
+        ],
+        "bottom": 1136.0
+      }
+    },
+    "vol3_overview_cards_count": {
+      "pass": true,
+      "detail": 9
+    },
+    "vol3_overview_cards_inside_canvas": {
+      "pass": true,
+      "detail": [
+        [
+          60.0,
+          166.0,
+          580,
+          320
+        ],
+        [
+          60.0,
+          516.0,
+          580,
+          320
+        ],
+        [
+          60.0,
+          866.0,
+          580,
+          320
+        ],
+        [
+          670.0,
+          166.0,
+          580,
+          320
+        ],
+        [
+          670.0,
+          516.0,
+          580,
+          320
+        ],
+        [
+          670.0,
+          866.0,
+          580,
+          320
+        ],
+        [
+          1280.0,
+          166.0,
+          580,
+          320
+        ],
+        [
+          1280.0,
+          516.0,
+          580,
+          320
+        ],
+        [
+          1280.0,
+          866.0,
+          580,
+          320
+        ]
+      ]
+    },
+    "vol3_overview_cards_no_card_overlap": {
+      "pass": true,
+      "detail": []
+    },
+    "vol3_overview_cards_balanced_rows": {
+      "pass": true,
+      "detail": [
+        3,
+        3,
+        3
+      ]
+    },
+    "vol3_footer_clearance": {
+      "pass": true,
+      "detail": {
+        "rows": [
+          3,
+          3,
+          3
+        ],
+        "bottom": 1186.0
+      }
+    },
+    "social_overview_cards_count": {
+      "pass": true,
+      "detail": 16
+    },
+    "social_overview_cards_inside_canvas": {
+      "pass": true,
+      "detail": [
+        [
+          60.0,
+          166.0,
+          420,
+          278
+        ],
+        [
+          60.0,
+          476.0,
+          420,
+          278
+        ],
+        [
+          60.0,
+          786.0,
+          420,
+          278
+        ],
+        [
+          60.0,
+          1096.0,
+          420,
+          278
+        ],
+        [
+          520.0,
+          166.0,
+          420,
+          278
+        ],
+        [
+          520.0,
+          476.0,
+          420,
+          278
+        ],
+        [
+          520.0,
+          786.0,
+          420,
+          278
+        ],
+        [
+          520.0,
+          1096.0,
+          420,
+          278
+        ],
+        [
+          980.0,
+          166.0,
+          420,
+          278
+        ],
+        [
+          980.0,
+          476.0,
+          420,
+          278
+        ],
+        [
+          980.0,
+          786.0,
+          420,
+          278
+        ],
+        [
+          980.0,
+          1096.0,
+          420,
+          278
+        ],
+        [
+          1440.0,
+          166.0,
+          420,
+          278
+        ],
+        [
+          1440.0,
+          476.0,
+          420,
+          278
+        ],
+        [
+          1440.0,
+          786.0,
+          420,
+          278
+        ],
+        [
+          1440.0,
+          1096.0,
+          420,
+          278
+        ]
+      ]
+    },
+    "social_overview_cards_no_card_overlap": {
+      "pass": true,
+      "detail": []
+    },
+    "social_overview_cards_balanced_rows": {
+      "pass": true,
+      "detail": [
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    "social_master_and_carriers_complete": {
+      "pass": true,
+      "detail": {
+        "rows": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "bottom": 1374.0
+      }
+    },
+    "guide_rule_cards_count": {
+      "pass": true,
+      "detail": 8
+    },
+    "guide_rule_cards_inside_canvas": {
+      "pass": true,
+      "detail": [
+        [
+          60.0,
+          166.0,
+          420,
+          278
+        ],
+        [
+          60.0,
+          476.0,
+          420,
+          278
+        ],
+        [
+          520.0,
+          166.0,
+          420,
+          278
+        ],
+        [
+          520.0,
+          476.0,
+          420,
+          278
+        ],
+        [
+          980.0,
+          166.0,
+          420,
+          278
+        ],
+        [
+          980.0,
+          476.0,
+          420,
+          278
+        ],
+        [
+          1440.0,
+          166.0,
+          420,
+          278
+        ],
+        [
+          1440.0,
+          476.0,
+          420,
+          278
+        ]
+      ]
+    },
+    "guide_rule_cards_no_card_overlap": {
+      "pass": true,
+      "detail": []
+    },
+    "guide_rule_cards_balanced_rows": {
+      "pass": true,
+      "detail": [
+        4,
+        4
+      ]
+    },
+    "polygon_ui_right_card_count": {
+      "pass": true,
+      "detail": [
+        [
+          1140.0,
+          156.0,
+          640,
+          112
+        ],
+        [
+          1140.0,
+          276.0,
+          640,
+          112
+        ],
+        [
+          1140.0,
+          396.0,
+          640,
+          112
+        ],
+        [
+          1140.0,
+          516.0,
+          640,
+          112
+        ],
+        [
+          1140.0,
+          636.0,
+          640,
+          112
+        ]
+      ]
+    },
+    "polygon_ui_cards_clear_dividers": {
+      "pass": true,
+      "detail": [
+        [
+          1140.0,
+          156.0,
+          640,
+          112
+        ],
+        [
+          1140.0,
+          276.0,
+          640,
+          112
+        ],
+        [
+          1140.0,
+          396.0,
+          640,
+          112
+        ],
+        [
+          1140.0,
+          516.0,
+          640,
+          112
+        ],
+        [
+          1140.0,
+          636.0,
+          640,
+          112
+        ]
+      ]
+    },
+    "print_sheet_file_exists": {
+      "pass": true,
+      "detail": null
+    }
+  },
+  "errors": []
+}

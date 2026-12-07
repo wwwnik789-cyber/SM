@@ -598,6 +598,10 @@
     "source_vectorization_agreement": {
       "pass": true,
       "detail": 0.9959612031386225
+    },
+    "targeted_layout_audit": {
+      "pass": true,
+      "detail": []
     }
   },
   "errors": [],

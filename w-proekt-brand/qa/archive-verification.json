@@ -5,7 +5,7 @@
       "testzip": "PASS",
       "required_entries": 10,
       "missing": [],
-      "entries": 145,
+      "entries": 146,
       "pass": true
     },
     "w-proekt-logos-vector.zip": {
@@ -19,7 +19,7 @@
       "testzip": "PASS",
       "required_entries": 5,
       "missing": [],
-      "entries": 43,
+      "entries": 44,
       "pass": true
     },
     "w-proekt-print-production.zip": {
