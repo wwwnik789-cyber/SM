@@ -16,5 +16,13 @@
       "recall": 0.9996364822935391,
       "precision": 0.9965918192246888
     }
+  },
+  "spelling_correction": {
+    "required_reading": "WПРОЕКТЕ",
+    "previous_reading": "WРОЕКТЕ",
+    "added_glyph": "Cyrillic П before existing Р",
+    "method": "W and all original letters retain extracted curves; П uses the same measured stem/bar geometry; wordmark shifted +190 units",
+    "coordinate_system": "2410 × 620 (was 2220 × 620)",
+    "files_updated": 35
   }
 }

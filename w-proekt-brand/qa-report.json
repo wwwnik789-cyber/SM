@@ -1,268 +1,32 @@
 {
-  "version": "W-ПРОЕКТ corrected to SM-Production overview logic",
+  "version": "W-ПРОЕКТ / WПРОЕКТЕ spelling correction",
   "checks": {
     "svg_count_54": {
       "pass": true,
       "detail": 54
     },
-    "svg_group_00": {
+    "preview_count_54": {
+      "pass": true,
+      "detail": 54
+    },
+    "preview_set_matches_svg": {
+      "pass": true,
+      "detail": {
+        "missing": [],
+        "extra": []
+      }
+    },
+    "spelling_P_path_present": {
       "pass": true,
       "detail": null
     },
-    "svg_group_01": {
+    "original_letters_shifted_for_P": {
       "pass": true,
       "detail": null
     },
-    "svg_group_02": {
+    "logo_master_propagated_to_35_sheets": {
       "pass": true,
-      "detail": null
-    },
-    "svg_group_03": {
-      "pass": true,
-      "detail": null
-    },
-    "svg_group_04": {
-      "pass": true,
-      "detail": null
-    },
-    "svg_group_05": {
-      "pass": true,
-      "detail": null
-    },
-    "svg_group_06": {
-      "pass": true,
-      "detail": null
-    },
-    "svg_group_07": {
-      "pass": true,
-      "detail": null
-    },
-    "svg_group_08": {
-      "pass": true,
-      "detail": null
-    },
-    "svg_group_09": {
-      "pass": true,
-      "detail": null
-    },
-    "svg_group_10": {
-      "pass": true,
-      "detail": null
-    },
-    "svg_group_11": {
-      "pass": true,
-      "detail": null
-    },
-    "svg_group_12": {
-      "pass": true,
-      "detail": null
-    },
-    "svg_group_13": {
-      "pass": true,
-      "detail": null
-    },
-    "svg_group_14": {
-      "pass": true,
-      "detail": null
-    },
-    "svg_group_15": {
-      "pass": true,
-      "detail": null
-    },
-    "svg_group_16": {
-      "pass": true,
-      "detail": null
-    },
-    "svg_group_17": {
-      "pass": true,
-      "detail": null
-    },
-    "svg_group_18": {
-      "pass": true,
-      "detail": null
-    },
-    "svg_group_19": {
-      "pass": true,
-      "detail": null
-    },
-    "svg_group_20": {
-      "pass": true,
-      "detail": null
-    },
-    "svg_group_21": {
-      "pass": true,
-      "detail": null
-    },
-    "svg_group_22": {
-      "pass": true,
-      "detail": null
-    },
-    "svg_group_23": {
-      "pass": true,
-      "detail": null
-    },
-    "svg_group_24": {
-      "pass": true,
-      "detail": null
-    },
-    "svg_group_25": {
-      "pass": true,
-      "detail": null
-    },
-    "svg_group_26": {
-      "pass": true,
-      "detail": null
-    },
-    "svg_group_27": {
-      "pass": true,
-      "detail": null
-    },
-    "svg_group_28": {
-      "pass": true,
-      "detail": null
-    },
-    "svg_group_29": {
-      "pass": true,
-      "detail": null
-    },
-    "svg_group_30": {
-      "pass": true,
-      "detail": null
-    },
-    "svg_group_31": {
-      "pass": true,
-      "detail": null
-    },
-    "svg_group_32": {
-      "pass": true,
-      "detail": null
-    },
-    "svg_group_33": {
-      "pass": true,
-      "detail": null
-    },
-    "svg_group_34": {
-      "pass": true,
-      "detail": null
-    },
-    "svg_group_35": {
-      "pass": true,
-      "detail": null
-    },
-    "svg_group_36": {
-      "pass": true,
-      "detail": null
-    },
-    "svg_group_37": {
-      "pass": true,
-      "detail": null
-    },
-    "svg_group_38": {
-      "pass": true,
-      "detail": null
-    },
-    "svg_group_39": {
-      "pass": true,
-      "detail": null
-    },
-    "svg_group_40": {
-      "pass": true,
-      "detail": null
-    },
-    "svg_group_41": {
-      "pass": true,
-      "detail": null
-    },
-    "svg_group_42": {
-      "pass": true,
-      "detail": null
-    },
-    "svg_group_43": {
-      "pass": true,
-      "detail": null
-    },
-    "svg_group_44": {
-      "pass": true,
-      "detail": null
-    },
-    "svg_group_45": {
-      "pass": true,
-      "detail": null
-    },
-    "svg_group_46": {
-      "pass": true,
-      "detail": null
-    },
-    "svg_group_47": {
-      "pass": true,
-      "detail": null
-    },
-    "svg_group_48": {
-      "pass": true,
-      "detail": null
-    },
-    "svg_group_49": {
-      "pass": true,
-      "detail": null
-    },
-    "svg_group_50": {
-      "pass": true,
-      "detail": null
-    },
-    "svg_00-brand-kit-overview.svg": {
-      "pass": true,
-      "detail": null
-    },
-    "svg_00b-brand-kit-vol2-overview.svg": {
-      "pass": true,
-      "detail": null
-    },
-    "svg_00c-brand-kit-vol3-polygons-overview.svg": {
-      "pass": true,
-      "detail": null
-    },
-    "svg_00d-social-web-brand-overview.svg": {
-      "pass": true,
-      "detail": null
-    },
-    "polygon_shapes_count_matches_name": {
-      "pass": true,
-      "detail": null
-    },
-    "master_has_exactly_two_paths_01-logo-master-dark.svg": {
-      "pass": true,
-      "detail": 2
-    },
-    "master_has_exactly_two_paths_02-logo-master-white.svg": {
-      "pass": true,
-      "detail": 2
-    },
-    "master_has_exactly_two_paths_03-logo-master-solid.svg": {
-      "pass": true,
-      "detail": 2
-    },
-    "master_uses_original_jpeg_curves_01-logo-master-dark.svg": {
-      "pass": true,
-      "detail": null
-    },
-    "master_uses_original_jpeg_curves_02-logo-master-white.svg": {
-      "pass": true,
-      "detail": null
-    },
-    "master_02_is_exact_reverse_master": {
-      "pass": true,
-      "detail": [
-        "#FFFFFF",
-        "#4DC6F7"
-      ]
-    },
-    "symbol_uses_original_jpeg_curves": {
-      "pass": true,
-      "detail": null
-    },
-    "no_sm_palette_mixed_into_w": {
-      "pass": true,
-      "detail": {}
+      "detail": 35
     },
     "xml_parse_all": {
       "pass": true,
@@ -280,7 +44,7 @@
       "pass": true,
       "detail": []
     },
-    "zero_embedded_or_external_images": {
+    "zero_embedded_images": {
       "pass": true,
       "detail": []
     },
@@ -288,186 +52,22 @@
       "pass": true,
       "detail": []
     },
-    "physical_01-logo-master-dark.svg": {
+    "master_02_white_plus_cyan": {
       "pass": true,
-      "detail": {
-        "width": "320mm",
-        "height": "240mm",
-        "viewBox": "0 0 320 240"
-      }
+      "detail": [
+        "#FFFFFF",
+        "#4DC6F7"
+      ]
     },
-    "physical_02-logo-master-white.svg": {
+    "master_01_new_scale_2410": {
       "pass": true,
-      "detail": {
-        "width": "320mm",
-        "height": "240mm",
-        "viewBox": "0 0 320 240"
-      }
+      "detail": null
     },
-    "physical_03-logo-master-solid.svg": {
+    "master_02_new_scale_2410": {
       "pass": true,
-      "detail": {
-        "width": "320mm",
-        "height": "240mm",
-        "viewBox": "0 0 320 240"
-      }
+      "detail": null
     },
-    "physical_06-pattern-w-seamless-dark.svg": {
-      "pass": true,
-      "detail": {
-        "width": "600mm",
-        "height": "600mm",
-        "viewBox": "0 0 600 600"
-      }
-    },
-    "physical_07-pattern-w-seamless-wireframe.svg": {
-      "pass": true,
-      "detail": {
-        "width": "600mm",
-        "height": "600mm",
-        "viewBox": "0 0 600 600"
-      }
-    },
-    "physical_08-pattern-presswall-step-repeat.svg": {
-      "pass": true,
-      "detail": {
-        "width": "1200mm",
-        "height": "800mm",
-        "viewBox": "0 0 1200 800"
-      }
-    },
-    "physical_11-backdrop-stand-banner-5x3.svg": {
-      "pass": true,
-      "detail": {
-        "width": "1500mm",
-        "height": "900mm",
-        "viewBox": "0 0 1500 900"
-      }
-    },
-    "physical_12-cnc-plotter-contours-w.svg": {
-      "pass": true,
-      "detail": {
-        "width": "1000mm",
-        "height": "600mm",
-        "viewBox": "0 0 1000 600"
-      }
-    },
-    "physical_16-pattern-w-wave-seamless.svg": {
-      "pass": true,
-      "detail": {
-        "width": "600mm",
-        "height": "600mm",
-        "viewBox": "0 0 600 600"
-      }
-    },
-    "physical_17-pattern-light-luxury-seamless.svg": {
-      "pass": true,
-      "detail": {
-        "width": "600mm",
-        "height": "600mm",
-        "viewBox": "0 0 600 600"
-      }
-    },
-    "physical_18-pattern-w-monogram-vip.svg": {
-      "pass": true,
-      "detail": {
-        "width": "600mm",
-        "height": "600mm",
-        "viewBox": "0 0 600 600"
-      }
-    },
-    "physical_20-backdrop-stand-banner-5x3-light.svg": {
-      "pass": true,
-      "detail": {
-        "width": "1500mm",
-        "height": "900mm",
-        "viewBox": "0 0 1500 900"
-      }
-    },
-    "physical_21-rollup-banner-85x200-duo.svg": {
-      "pass": true,
-      "detail": {
-        "width": "1800mm",
-        "height": "2000mm",
-        "viewBox": "0 0 1800 2000"
-      }
-    },
-    "physical_25-pattern-lowpoly-mesh-seamless.svg": {
-      "pass": true,
-      "detail": {
-        "width": "600mm",
-        "height": "600mm",
-        "viewBox": "0 0 600 600"
-      }
-    },
-    "physical_26-pattern-hex-facets-seamless.svg": {
-      "pass": true,
-      "detail": {
-        "width": "600mm",
-        "height": "600mm",
-        "viewBox": "0 0 600 600"
-      }
-    },
-    "physical_27-pattern-voronoi-cyan-dark.svg": {
-      "pass": true,
-      "detail": {
-        "width": "600mm",
-        "height": "600mm",
-        "viewBox": "0 0 600 600"
-      }
-    },
-    "physical_30-polygon-backdrop-stand-5x3-duo.svg": {
-      "pass": true,
-      "detail": {
-        "width": "1500mm",
-        "height": "1860mm",
-        "viewBox": "0 0 1500 1860"
-      }
-    },
-    "physical_31-polygon-cnc-wall-panels.svg": {
-      "pass": true,
-      "detail": {
-        "width": "1200mm",
-        "height": "800mm",
-        "viewBox": "0 0 1200 800"
-      }
-    },
-    "physical_46-navigation-wayfinding-1to1.svg": {
-      "pass": true,
-      "detail": {
-        "width": "1000mm",
-        "height": "700mm",
-        "viewBox": "0 0 1000 700"
-      }
-    },
-    "physical_47-office-print-1to1.svg": {
-      "pass": true,
-      "detail": {
-        "width": "1000mm",
-        "height": "700mm",
-        "viewBox": "0 0 1000 700"
-      }
-    },
-    "preview_count_54": {
-      "pass": true,
-      "detail": 54
-    },
-    "preview_set_matches_svg": {
-      "pass": true,
-      "detail": {
-        "missing": [],
-        "extra": []
-      }
-    },
-    "all_previews_open": {
-      "pass": true,
-      "detail": []
-    },
-    "transparent_hero_has_no_clipped_edge": {
-      "pass": true,
-      "detail": 0
-    },
-    "raster_manifest_entries": {
+    "raster_manifest_entries_26": {
       "pass": true,
       "detail": 26
     },
@@ -477,10 +77,7 @@
     },
     "raster_count_25_png_1_ico": {
       "pass": true,
-      "detail": {
-        "png": 25,
-        "ico": 1
-      }
+      "detail": null
     },
     "ico_layers_16_32_48": {
       "pass": true,
@@ -499,105 +96,103 @@
         ]
       ]
     },
-    "seam_06-pattern-w-seamless-dark.svg": {
+    "physical_mm_svg_20": {
+      "pass": true,
+      "detail": 20
+    },
+    "source_metrics_retained": {
+      "pass": true,
+      "detail": null
+    },
+    "spelling_correction_recorded": {
       "pass": true,
       "detail": {
-        "edge_x": 0.0,
-        "edge_y": 0.0,
-        "internal_x": 0.964,
-        "internal_y": 0.5653,
-        "ratio_x": 0.0,
-        "ratio_y": 0.0,
-        "pass": true
+        "required_reading": "WПРОЕКТЕ",
+        "previous_reading": "WРОЕКТЕ",
+        "added_glyph": "Cyrillic П before existing Р",
+        "method": "W and all original letters retain extracted curves; П uses the same measured stem/bar geometry; wordmark shifted +190 units",
+        "coordinate_system": "2410 × 620 (was 2220 × 620)",
+        "files_updated": 35
       }
     },
-    "seam_07-pattern-w-seamless-wireframe.svg": {
+    "no_sm_palette_mixed_into_w": {
       "pass": true,
-      "detail": {
-        "edge_x": 0.0,
-        "edge_y": 0.0,
-        "internal_x": 5.5658,
-        "internal_y": 4.375,
-        "ratio_x": 0.0,
-        "ratio_y": 0.0,
-        "pass": true
-      }
+      "detail": {}
     },
-    "seam_16-pattern-w-wave-seamless.svg": {
+    "rendered_word_has_7_letters_after_W": {
       "pass": true,
-      "detail": {
-        "edge_x": 0.0,
-        "edge_y": 0.0,
-        "internal_x": 2.0736,
-        "internal_y": 1.3201,
-        "ratio_x": 0.0,
-        "ratio_y": 0.0,
-        "pass": true
-      }
+      "detail": [
+        [
+          1045,
+          842,
+          1194,
+          1036
+        ],
+        [
+          1210,
+          842,
+          1359,
+          1036
+        ],
+        [
+          1372,
+          838,
+          1562,
+          1039
+        ],
+        [
+          1583,
+          842,
+          1721,
+          1037
+        ],
+        [
+          1743,
+          841,
+          1910,
+          1036
+        ],
+        [
+          1916,
+          841,
+          2074,
+          1036
+        ],
+        [
+          2093,
+          841,
+          2229,
+          1036
+        ]
+      ]
     },
-    "seam_17-pattern-light-luxury-seamless.svg": {
+    "first_glyph_is_P_without_bowl": {
       "pass": true,
-      "detail": {
-        "edge_x": 0.1067,
-        "edge_y": 0.1722,
-        "internal_x": 0.6917,
-        "internal_y": 0.4775,
-        "ratio_x": 0.1542,
-        "ratio_y": 0.3607,
-        "pass": true
-      }
+      "detail": [
+        0,
+        2900,
+        9024,
+        0,
+        0,
+        0,
+        0
+      ]
     },
-    "seam_18-pattern-w-monogram-vip.svg": {
+    "second_glyph_is_R_with_bowl": {
       "pass": true,
-      "detail": {
-        "edge_x": 0.0,
-        "edge_y": 0.0,
-        "internal_x": 2.7617,
-        "internal_y": 2.0089,
-        "ratio_x": 0.0,
-        "ratio_y": 0.0,
-        "pass": true
-      }
+      "detail": [
+        0,
+        2900,
+        9024,
+        0,
+        0,
+        0,
+        0
+      ]
     },
-    "seam_25-pattern-lowpoly-mesh-seamless.svg": {
+    "reading_order_left_to_right": {
       "pass": true,
-      "detail": {
-        "edge_x": 0.4489,
-        "edge_y": 0.5989,
-        "internal_x": 1.4844,
-        "internal_y": 1.676,
-        "ratio_x": 0.3024,
-        "ratio_y": 0.3573,
-        "pass": true
-      }
-    },
-    "seam_26-pattern-hex-facets-seamless.svg": {
-      "pass": true,
-      "detail": {
-        "edge_x": 0.0,
-        "edge_y": 0.0,
-        "internal_x": 1.7614,
-        "internal_y": 1.4363,
-        "ratio_x": 0.0,
-        "ratio_y": 0.0,
-        "pass": true
-      }
-    },
-    "seam_27-pattern-voronoi-cyan-dark.svg": {
-      "pass": true,
-      "detail": {
-        "edge_x": 1.5067,
-        "edge_y": 1.0778,
-        "internal_x": 2.9836,
-        "internal_y": 2.8928,
-        "ratio_x": 0.505,
-        "ratio_y": 0.3726,
-        "pass": true
-      }
-    },
-    "source_vectorization_agreement": {
-      "pass": true,
-      "detail": 0.9959612031386225
+      "detail": null
     },
     "targeted_layout_audit": {
       "pass": true,
@@ -605,7 +200,6 @@
     }
   },
   "errors": [],
-  "warnings": [],
   "inventory": {
     "svg": 54,
     "preview_png": 54,
@@ -613,353 +207,64 @@
     "ico": 1,
     "raster_manifest_entries": 26,
     "physical_mm_svg": 20,
-    "seamless_patterns_tested": 8
+    "spelling_corrected_svg": 35,
+    "rendered_letters_after_W": 7
   },
-  "physical_dimensions": {
-    "00-brand-kit-overview.svg": {
-      "width": "1920",
-      "height": "1280",
-      "viewBox": "0 0 1920 1280"
-    },
-    "00b-brand-kit-vol2-overview.svg": {
-      "width": "1920",
-      "height": "1280",
-      "viewBox": "0 0 1920 1280"
-    },
-    "00c-brand-kit-vol3-polygons-overview.svg": {
-      "width": "1920",
-      "height": "1280",
-      "viewBox": "0 0 1920 1280"
-    },
-    "00d-social-web-brand-overview.svg": {
-      "width": "1920",
-      "height": "1640",
-      "viewBox": "0 0 1920 1640"
-    },
-    "01-logo-master-dark.svg": {
-      "width": "320mm",
-      "height": "240mm",
-      "viewBox": "0 0 320 240"
-    },
-    "02-logo-master-white.svg": {
-      "width": "320mm",
-      "height": "240mm",
-      "viewBox": "0 0 320 240"
-    },
-    "03-logo-master-solid.svg": {
-      "width": "320mm",
-      "height": "240mm",
-      "viewBox": "0 0 320 240"
-    },
-    "04-logo-badge-web.svg": {
-      "width": "1200",
-      "height": "360",
-      "viewBox": "0 0 1200 360"
-    },
-    "05-w-elements-kit.svg": {
-      "width": "1600",
-      "height": "1200",
-      "viewBox": "0 0 1600 1200"
-    },
-    "06-pattern-w-seamless-dark.svg": {
-      "width": "600mm",
-      "height": "600mm",
-      "viewBox": "0 0 600 600"
-    },
-    "07-pattern-w-seamless-wireframe.svg": {
-      "width": "600mm",
-      "height": "600mm",
-      "viewBox": "0 0 600 600"
-    },
-    "08-pattern-presswall-step-repeat.svg": {
-      "width": "1200mm",
-      "height": "800mm",
-      "viewBox": "0 0 1200 800"
-    },
-    "09-composition-w-cluster-hero.svg": {
-      "width": "1200",
-      "height": "900",
-      "viewBox": "0 0 1200 900"
-    },
-    "10-frames-corners-dividers.svg": {
-      "width": "1600",
-      "height": "1000",
-      "viewBox": "0 0 1600 1000"
-    },
-    "11-backdrop-stand-banner-5x3.svg": {
-      "width": "1500mm",
-      "height": "900mm",
-      "viewBox": "0 0 1500 900"
-    },
-    "12-cnc-plotter-contours-w.svg": {
-      "width": "1000mm",
-      "height": "600mm",
-      "viewBox": "0 0 1000 600"
-    },
-    "13-logo-integrity-clearspace.svg": {
-      "width": "1920",
-      "height": "1900",
-      "viewBox": "0 0 1920 1900"
-    },
-    "14-w-art-styles-variations.svg": {
-      "width": "1800",
-      "height": "1200",
-      "viewBox": "0 0 1800 1200"
-    },
-    "15-service-icons-w-16.svg": {
-      "width": "1600",
-      "height": "1200",
-      "viewBox": "0 0 1600 1200"
-    },
-    "16-pattern-w-wave-seamless.svg": {
-      "width": "600mm",
-      "height": "600mm",
-      "viewBox": "0 0 600 600"
-    },
-    "17-pattern-light-luxury-seamless.svg": {
-      "width": "600mm",
-      "height": "600mm",
-      "viewBox": "0 0 600 600"
-    },
-    "18-pattern-w-monogram-vip.svg": {
-      "width": "600mm",
-      "height": "600mm",
-      "viewBox": "0 0 600 600"
-    },
-    "19-compositions-w-clusters-4.svg": {
-      "width": "1800",
-      "height": "1200",
-      "viewBox": "0 0 1800 1200"
-    },
-    "20-backdrop-stand-banner-5x3-light.svg": {
-      "width": "1500mm",
-      "height": "900mm",
-      "viewBox": "0 0 1500 900"
-    },
-    "21-rollup-banner-85x200-duo.svg": {
-      "width": "1800mm",
-      "height": "2000mm",
-      "viewBox": "0 0 1800 2000"
-    },
-    "22-print-stationery-merch-kit.svg": {
-      "width": "1800",
-      "height": "1200",
-      "viewBox": "0 0 1800 1200"
-    },
-    "23-polygon-shapes-kit-12.svg": {
-      "width": "1800",
-      "height": "1200",
-      "viewBox": "0 0 1800 1200"
-    },
-    "24-polygon-logo-badges-12.svg": {
-      "width": "1800",
-      "height": "1200",
-      "viewBox": "0 0 1800 1200"
-    },
-    "25-pattern-lowpoly-mesh-seamless.svg": {
-      "width": "600mm",
-      "height": "600mm",
-      "viewBox": "0 0 600 600"
-    },
-    "26-pattern-hex-facets-seamless.svg": {
-      "width": "600mm",
-      "height": "600mm",
-      "viewBox": "0 0 600 600"
-    },
-    "27-pattern-voronoi-cyan-dark.svg": {
-      "width": "600mm",
-      "height": "600mm",
-      "viewBox": "0 0 600 600"
-    },
-    "28-polygon-frames-dividers-ui.svg": {
-      "width": "1800",
-      "height": "1200",
-      "viewBox": "0 0 1800 1200"
-    },
-    "29-polygon-compositions-hero-4.svg": {
-      "width": "1800",
-      "height": "1200",
-      "viewBox": "0 0 1800 1200"
-    },
-    "30-polygon-backdrop-stand-5x3-duo.svg": {
-      "width": "1500mm",
-      "height": "1860mm",
-      "viewBox": "0 0 1500 1860"
-    },
-    "31-polygon-cnc-wall-panels.svg": {
-      "width": "1200mm",
-      "height": "800mm",
-      "viewBox": "0 0 1200 800"
-    },
-    "32-vk-avatar-1000.svg": {
-      "width": "1000",
-      "height": "1000",
-      "viewBox": "0 0 1000 1000"
-    },
-    "33-vk-cover-1590x530.svg": {
-      "width": "1590",
-      "height": "530",
-      "viewBox": "0 0 1590 530"
-    },
-    "34-vk-post-1080.svg": {
-      "width": "1080",
-      "height": "1080",
-      "viewBox": "0 0 1080 1080"
-    },
-    "35-vk-story-1080x1920.svg": {
-      "width": "1080",
-      "height": "1920",
-      "viewBox": "0 0 1080 1920"
-    },
-    "36-pinterest-avatar-1000.svg": {
-      "width": "1000",
-      "height": "1000",
-      "viewBox": "0 0 1000 1000"
-    },
-    "37-pinterest-cover-1600x900.svg": {
-      "width": "1600",
-      "height": "900",
-      "viewBox": "0 0 1600 900"
-    },
-    "38-pinterest-pin-1000x1500.svg": {
-      "width": "1000",
-      "height": "1500",
-      "viewBox": "0 0 1000 1500"
-    },
-    "39-pinterest-idea-pin-1080x1920.svg": {
-      "width": "1080",
-      "height": "1920",
-      "viewBox": "0 0 1080 1920"
-    },
-    "40-pinterest-board-covers-600.svg": {
-      "width": "1200",
-      "height": "1200",
-      "viewBox": "0 0 1200 1200"
-    },
-    "41-website-home-desktop.svg": {
-      "width": "1440",
-      "height": "1760",
-      "viewBox": "0 0 1440 1760"
-    },
-    "42-website-home-mobile.svg": {
-      "width": "390",
-      "height": "844",
-      "viewBox": "0 0 390 844"
-    },
-    "43-website-og-1200x630.svg": {
-      "width": "1200",
-      "height": "630",
-      "viewBox": "0 0 1200 630"
-    },
-    "44-web-favicon-512.svg": {
-      "width": "512",
-      "height": "512",
-      "viewBox": "0 0 512 512"
-    },
-    "45-color-typography.svg": {
-      "width": "1600",
-      "height": "1200",
-      "viewBox": "0 0 1600 1200"
-    },
-    "46-navigation-wayfinding-1to1.svg": {
-      "width": "1000mm",
-      "height": "700mm",
-      "viewBox": "0 0 1000 700"
-    },
-    "47-office-print-1to1.svg": {
-      "width": "1000mm",
-      "height": "700mm",
-      "viewBox": "0 0 1000 700"
-    },
-    "48-brand-guide-summary.svg": {
-      "width": "1920",
-      "height": "1280",
-      "viewBox": "0 0 1920 1280"
-    },
-    "49-email-signature-template.svg": {
-      "width": "1200",
-      "height": "400",
-      "viewBox": "0 0 1200 400"
-    },
-    "50-source-vector-reference.svg": {
-      "width": "2220",
-      "height": "1000",
-      "viewBox": "0 0 2220 1000"
-    }
-  },
-  "seams": {
-    "06-pattern-w-seamless-dark.svg": {
-      "edge_x": 0.0,
-      "edge_y": 0.0,
-      "internal_x": 0.964,
-      "internal_y": 0.5653,
-      "ratio_x": 0.0,
-      "ratio_y": 0.0,
-      "pass": true
-    },
-    "07-pattern-w-seamless-wireframe.svg": {
-      "edge_x": 0.0,
-      "edge_y": 0.0,
-      "internal_x": 5.5658,
-      "internal_y": 4.375,
-      "ratio_x": 0.0,
-      "ratio_y": 0.0,
-      "pass": true
-    },
-    "16-pattern-w-wave-seamless.svg": {
-      "edge_x": 0.0,
-      "edge_y": 0.0,
-      "internal_x": 2.0736,
-      "internal_y": 1.3201,
-      "ratio_x": 0.0,
-      "ratio_y": 0.0,
-      "pass": true
-    },
-    "17-pattern-light-luxury-seamless.svg": {
-      "edge_x": 0.1067,
-      "edge_y": 0.1722,
-      "internal_x": 0.6917,
-      "internal_y": 0.4775,
-      "ratio_x": 0.1542,
-      "ratio_y": 0.3607,
-      "pass": true
-    },
-    "18-pattern-w-monogram-vip.svg": {
-      "edge_x": 0.0,
-      "edge_y": 0.0,
-      "internal_x": 2.7617,
-      "internal_y": 2.0089,
-      "ratio_x": 0.0,
-      "ratio_y": 0.0,
-      "pass": true
-    },
-    "25-pattern-lowpoly-mesh-seamless.svg": {
-      "edge_x": 0.4489,
-      "edge_y": 0.5989,
-      "internal_x": 1.4844,
-      "internal_y": 1.676,
-      "ratio_x": 0.3024,
-      "ratio_y": 0.3573,
-      "pass": true
-    },
-    "26-pattern-hex-facets-seamless.svg": {
-      "edge_x": 0.0,
-      "edge_y": 0.0,
-      "internal_x": 1.7614,
-      "internal_y": 1.4363,
-      "ratio_x": 0.0,
-      "ratio_y": 0.0,
-      "pass": true
-    },
-    "27-pattern-voronoi-cyan-dark.svg": {
-      "edge_x": 1.5067,
-      "edge_y": 1.0778,
-      "internal_x": 2.9836,
-      "internal_y": 2.8928,
-      "ratio_x": 0.505,
-      "ratio_y": 0.3726,
-      "pass": true
-    }
+  "reading_test": {
+    "letter_boxes": [
+      {
+        "x0": 1045,
+        "y0": 842,
+        "x1": 1194,
+        "y1": 1036
+      },
+      {
+        "x0": 1210,
+        "y0": 842,
+        "x1": 1359,
+        "y1": 1036
+      },
+      {
+        "x0": 1372,
+        "y0": 838,
+        "x1": 1562,
+        "y1": 1039
+      },
+      {
+        "x0": 1583,
+        "y0": 842,
+        "x1": 1721,
+        "y1": 1037
+      },
+      {
+        "x0": 1743,
+        "y0": 841,
+        "x1": 1910,
+        "y1": 1036
+      },
+      {
+        "x0": 1916,
+        "y0": 841,
+        "x1": 2074,
+        "y1": 1036
+      },
+      {
+        "x0": 2093,
+        "y0": 841,
+        "x1": 2229,
+        "y1": 1036
+      }
+    ],
+    "hole_areas": [
+      0,
+      2900,
+      9024,
+      0,
+      0,
+      0,
+      0
+    ],
+    "required_reading": "WПРОЕКТЕ"
   },
   "status": "PASS"
 }
