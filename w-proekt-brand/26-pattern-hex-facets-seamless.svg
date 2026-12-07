@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="600mm" height="600mm" viewBox="0 0 600 600">
+  <title>W-ПРОЕКТ — бесшовный фасеточный hex-паттерн</title>
+  <defs>
+    <linearGradient id="p26_navy_grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1025A4"/>
+      <stop offset="55%" stop-color="#061581"/>
+      <stop offset="100%" stop-color="#030B45"/>
+    </linearGradient>
+    <linearGradient id="p26_cyan_grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8BE2FF"/>
+      <stop offset="48%" stop-color="#4DC6F7"/>
+      <stop offset="100%" stop-color="#1596D0"/>
+    </linearGradient>
+    <linearGradient id="p26_line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4DC6F7" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#4DC6F7"/>
+      <stop offset="72%" stop-color="#061581"/>
+      <stop offset="100%" stop-color="#061581" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="p26_dark_bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0C1850"/>
+      <stop offset="48%" stop-color="#070D2A"/>
+      <stop offset="100%" stop-color="#03071A"/>
+    </linearGradient>
+    <radialGradient id="p26_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#4DC6F7" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#070D2A" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="p26_grid" width="96" height="96" patternUnits="userSpaceOnUse">
+      <path d="M96 0L0 96" fill="none" stroke="#4DC6F7" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+    <pattern id="p26_grid_light" width="96" height="96" patternUnits="userSpaceOnUse">
+      <path d="M96 0L0 96" fill="none" stroke="#061581" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern></defs>
+<rect width="600" height="600" fill="#F5FAFF"/><path d="M75 13L128.69 44L128.69 106L75 137L21.31 106L21.31 44Z" fill="#EAF6FE" stroke="#061581" stroke-width="1" stroke-opacity="0.32"/><path d="M75 41L104.44 58L104.44 92L75 109L45.56 92L45.56 58Z" fill="#4DC6F7" fill-opacity="0.12" stroke="#4DC6F7" stroke-width="0.8"/><path d="M225 13L278.69 44L278.69 106L225 137L171.31 106L171.31 44Z" fill="#FFFFFF" stroke="#061581" stroke-width="1" stroke-opacity="0.32"/><path d="M225 41L254.44 58L254.44 92L225 109L195.56 92L195.56 58Z" fill="#4DC6F7" fill-opacity="0.16999999999999998" stroke="#4DC6F7" stroke-width="0.8"/><path d="M375 13L428.69 44L428.69 106L375 137L321.31 106L321.31 44Z" fill="#EAF6FE" stroke="#061581" stroke-width="1" stroke-opacity="0.32"/><path d="M375 41L404.44 58L404.44 92L375 109L345.56 92L345.56 58Z" fill="#4DC6F7" fill-opacity="0.22" stroke="#4DC6F7" stroke-width="0.8"/><path d="M525 13L578.69 44L578.69 106L525 137L471.31 106L471.31 44Z" fill="#FFFFFF" stroke="#061581" stroke-width="1" stroke-opacity="0.32"/><path d="M525 41L554.44 58L554.44 92L525 109L495.56 92L495.56 58Z" fill="#4DC6F7" fill-opacity="0.12" stroke="#4DC6F7" stroke-width="0.8"/><path d="M75 163L128.69 194L128.69 256L75 287L21.31 256L21.31 194Z" fill="#FFFFFF" stroke="#061581" stroke-width="1" stroke-opacity="0.32"/><path d="M75 191L104.44 208L104.44 242L75 259L45.56 242L45.56 208Z" fill="#4DC6F7" fill-opacity="0.16999999999999998" stroke="#4DC6F7" stroke-width="0.8"/><path d="M225 163L278.69 194L278.69 256L225 287L171.31 256L171.31 194Z" fill="#EAF6FE" stroke="#061581" stroke-width="1" stroke-opacity="0.32"/><path d="M225 191L254.44 208L254.44 242L225 259L195.56 242L195.56 208Z" fill="#4DC6F7" fill-opacity="0.22" stroke="#4DC6F7" stroke-width="0.8"/><path d="M375 163L428.69 194L428.69 256L375 287L321.31 256L321.31 194Z" fill="#FFFFFF" stroke="#061581" stroke-width="1" stroke-opacity="0.32"/><path d="M375 191L404.44 208L404.44 242L375 259L345.56 242L345.56 208Z" fill="#4DC6F7" fill-opacity="0.12" stroke="#4DC6F7" stroke-width="0.8"/><path d="M525 163L578.69 194L578.69 256L525 287L471.31 256L471.31 194Z" fill="#EAF6FE" stroke="#061581" stroke-width="1" stroke-opacity="0.32"/><path d="M525 191L554.44 208L554.44 242L525 259L495.56 242L495.56 208Z" fill="#4DC6F7" fill-opacity="0.16999999999999998" stroke="#4DC6F7" stroke-width="0.8"/><path d="M75 313L128.69 344L128.69 406L75 437L21.31 406L21.31 344Z" fill="#EAF6FE" stroke="#061581" stroke-width="1" stroke-opacity="0.32"/><path d="M75 341L104.44 358L104.44 392L75 409L45.56 392L45.56 358Z" fill="#4DC6F7" fill-opacity="0.22" stroke="#4DC6F7" stroke-width="0.8"/><path d="M225 313L278.69 344L278.69 406L225 437L171.31 406L171.31 344Z" fill="#FFFFFF" stroke="#061581" stroke-width="1" stroke-opacity="0.32"/><path d="M225 341L254.44 358L254.44 392L225 409L195.56 392L195.56 358Z" fill="#4DC6F7" fill-opacity="0.12" stroke="#4DC6F7" stroke-width="0.8"/><path d="M375 313L428.69 344L428.69 406L375 437L321.31 406L321.31 344Z" fill="#EAF6FE" stroke="#061581" stroke-width="1" stroke-opacity="0.32"/><path d="M375 341L404.44 358L404.44 392L375 409L345.56 392L345.56 358Z" fill="#4DC6F7" fill-opacity="0.16999999999999998" stroke="#4DC6F7" stroke-width="0.8"/><path d="M525 313L578.69 344L578.69 406L525 437L471.31 406L471.31 344Z" fill="#FFFFFF" stroke="#061581" stroke-width="1" stroke-opacity="0.32"/><path d="M525 341L554.44 358L554.44 392L525 409L495.56 392L495.56 358Z" fill="#4DC6F7" fill-opacity="0.22" stroke="#4DC6F7" stroke-width="0.8"/><path d="M75 463L128.69 494L128.69 556L75 587L21.31 556L21.31 494Z" fill="#FFFFFF" stroke="#061581" stroke-width="1" stroke-opacity="0.32"/><path d="M75 491L104.44 508L104.44 542L75 559L45.56 542L45.56 508Z" fill="#4DC6F7" fill-opacity="0.12" stroke="#4DC6F7" stroke-width="0.8"/><path d="M225 463L278.69 494L278.69 556L225 587L171.31 556L171.31 494Z" fill="#EAF6FE" stroke="#061581" stroke-width="1" stroke-opacity="0.32"/><path d="M225 491L254.44 508L254.44 542L225 559L195.56 542L195.56 508Z" fill="#4DC6F7" fill-opacity="0.16999999999999998" stroke="#4DC6F7" stroke-width="0.8"/><path d="M375 463L428.69 494L428.69 556L375 587L321.31 556L321.31 494Z" fill="#FFFFFF" stroke="#061581" stroke-width="1" stroke-opacity="0.32"/><path d="M375 491L404.44 508L404.44 542L375 559L345.56 542L345.56 508Z" fill="#4DC6F7" fill-opacity="0.22" stroke="#4DC6F7" stroke-width="0.8"/><path d="M525 463L578.69 494L578.69 556L525 587L471.31 556L471.31 494Z" fill="#EAF6FE" stroke="#061581" stroke-width="1" stroke-opacity="0.32"/><path d="M525 491L554.44 508L554.44 542L525 559L495.56 542L495.56 508Z" fill="#4DC6F7" fill-opacity="0.12" stroke="#4DC6F7" stroke-width="0.8"/>
+</svg>

@@ -1,45 +1,32 @@
-{
-  "project": "W-ПРОЕКТ",
-  "archives": [
-    {
-      "file": "w-proekt-logos-vector.zip",
-      "url": "https://raw.githubusercontent.com/wwwnik789-cyber/SM/arena/b5949c73-sm/w-proekt-brand/w-proekt-logos-vector.zip",
-      "bytes": 1158890,
-      "files": 16,
-      "sha256": "f9b87a0459f1fe32d695b441c508bdec5293ed89717919be39a19b2f8a4ecc18",
-      "testzip": "OK"
-    },
-    {
-      "file": "w-proekt-patterns-icons.zip",
-      "url": "https://raw.githubusercontent.com/wwwnik789-cyber/SM/arena/b5949c73-sm/w-proekt-brand/w-proekt-patterns-icons.zip",
-      "bytes": 44019,
-      "files": 6,
-      "sha256": "a59fa59236e71a86a613f478e04db4638fe1528c1c3b54f81e03c88ab4750c3e",
-      "testzip": "OK"
-    },
-    {
-      "file": "w-proekt-print-production.zip",
-      "url": "https://raw.githubusercontent.com/wwwnik789-cyber/SM/arena/b5949c73-sm/w-proekt-brand/w-proekt-print-production.zip",
-      "bytes": 241326,
-      "files": 13,
-      "sha256": "5f3a1a302b355148e3cbdf7398ad3bd6e151562c9156093681d141b32b4cc472",
-      "testzip": "OK"
-    },
-    {
-      "file": "w-proekt-social-web-brand.zip",
-      "url": "https://raw.githubusercontent.com/wwwnik789-cyber/SM/arena/b5949c73-sm/w-proekt-brand/w-proekt-social-web-brand.zip",
-      "bytes": 2933089,
-      "files": 57,
-      "sha256": "5f0dfcea05bcc913c2e2a3a84b6a935c1a371662988a741b7014c66fafc1cfb5",
-      "testzip": "OK"
-    },
-    {
-      "file": "w-proekt-brand-all.zip",
-      "url": "https://raw.githubusercontent.com/wwwnik789-cyber/SM/arena/b5949c73-sm/w-proekt-brand/w-proekt-brand-all.zip",
-      "bytes": 5124096,
-      "files": 111,
-      "sha256": "1f83a3342b5f47f0fc65f503a6df76f03cfcd87f0886fb7b0d24655a84f0588d",
-      "testzip": "OK"
-    }
-  ]
-}
+[
+  {
+    "file": "w-proekt-brand-all.zip",
+    "bytes": 7307083,
+    "sha256": "7ca75bc913cfa9739d2fd750effb93c7f2546841f10445a43c604b9334baed0a",
+    "entries": 145
+  },
+  {
+    "file": "w-proekt-logos-vector.zip",
+    "bytes": 1637801,
+    "sha256": "1ce79f5f47b286e3657ed27ba6ee8b5bd1f0b8125c38b1f5f497c11872773336",
+    "entries": 21
+  },
+  {
+    "file": "w-proekt-patterns-icons.zip",
+    "bytes": 1514839,
+    "sha256": "6e992546960a4c9c86dd7e37381bf2cf56953333fa7ee1f0cea567ad25131c3f",
+    "entries": 43
+  },
+  {
+    "file": "w-proekt-print-production.zip",
+    "bytes": 1311734,
+    "sha256": "0988155d61dd8ad732b608e8fe845f6a832b2185722effb15ae861de47343b73",
+    "entries": 28
+  },
+  {
+    "file": "w-proekt-social-web-brand.zip",
+    "bytes": 3004470,
+    "sha256": "038587d4e5f956042ab40e23bf37fb74772507e005f22b692ade99660b8f895a",
+    "entries": 59
+  }
+]

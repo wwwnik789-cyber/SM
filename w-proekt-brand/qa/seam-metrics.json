@@ -1,0 +1,74 @@
+{
+  "06-pattern-w-seamless-dark.svg": {
+    "edge_x": 0.0,
+    "edge_y": 0.0,
+    "internal_x": 0.964,
+    "internal_y": 0.5653,
+    "ratio_x": 0.0,
+    "ratio_y": 0.0,
+    "pass": true
+  },
+  "07-pattern-w-seamless-wireframe.svg": {
+    "edge_x": 0.0,
+    "edge_y": 0.0,
+    "internal_x": 5.5658,
+    "internal_y": 4.375,
+    "ratio_x": 0.0,
+    "ratio_y": 0.0,
+    "pass": true
+  },
+  "16-pattern-w-wave-seamless.svg": {
+    "edge_x": 0.0,
+    "edge_y": 0.0,
+    "internal_x": 2.0736,
+    "internal_y": 1.3201,
+    "ratio_x": 0.0,
+    "ratio_y": 0.0,
+    "pass": true
+  },
+  "17-pattern-light-luxury-seamless.svg": {
+    "edge_x": 0.1067,
+    "edge_y": 0.1722,
+    "internal_x": 0.6917,
+    "internal_y": 0.4775,
+    "ratio_x": 0.1542,
+    "ratio_y": 0.3607,
+    "pass": true
+  },
+  "18-pattern-w-monogram-vip.svg": {
+    "edge_x": 0.0,
+    "edge_y": 0.0,
+    "internal_x": 2.7617,
+    "internal_y": 2.0089,
+    "ratio_x": 0.0,
+    "ratio_y": 0.0,
+    "pass": true
+  },
+  "25-pattern-lowpoly-mesh-seamless.svg": {
+    "edge_x": 0.4489,
+    "edge_y": 0.5989,
+    "internal_x": 1.4844,
+    "internal_y": 1.676,
+    "ratio_x": 0.3024,
+    "ratio_y": 0.3573,
+    "pass": true
+  },
+  "26-pattern-hex-facets-seamless.svg": {
+    "edge_x": 0.0,
+    "edge_y": 0.0,
+    "internal_x": 1.7614,
+    "internal_y": 1.4363,
+    "ratio_x": 0.0,
+    "ratio_y": 0.0,
+    "pass": true
+  },
+  "27-pattern-voronoi-cyan-dark.svg": {
+    "edge_x": 1.5067,
+    "edge_y": 1.0778,
+    "internal_x": 2.9836,
+    "internal_y": 2.8928,
+    "ratio_x": 0.505,
+    "ratio_y": 0.3726,
+    "pass": true
+  }
+}

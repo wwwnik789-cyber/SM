@@ -1,150 +1,156 @@
 [
   {
-    "file": "social-web-png/vk-avatar-1000.png",
+    "file": "social-web-png/00d-social-web-brand-overview.png",
+    "width": 1920,
+    "height": 1640,
+    "mode": "RGB"
+  },
+  {
+    "file": "social-web-png/32-vk-avatar-1000.png",
     "width": 1000,
     "height": 1000,
     "mode": "RGB"
   },
   {
-    "file": "social-web-png/vk-avatar-512.png",
-    "width": 512,
-    "height": 512,
-    "mode": "RGB"
-  },
-  {
-    "file": "social-web-png/vk-cover-1590x530.png",
+    "file": "social-web-png/33-vk-cover-1590x530.png",
     "width": 1590,
     "height": 530,
     "mode": "RGB"
   },
   {
-    "file": "social-web-png/vk-cover-safe-zone-1196x400.png",
-    "width": 1196,
-    "height": 400,
-    "mode": "RGB"
-  },
-  {
-    "file": "social-web-png/vk-post-1080x1080.png",
+    "file": "social-web-png/34-vk-post-1080.png",
     "width": 1080,
     "height": 1080,
     "mode": "RGB"
   },
   {
-    "file": "social-web-png/vk-story-1080x1920.png",
+    "file": "social-web-png/35-vk-story-1080x1920.png",
     "width": 1080,
     "height": 1920,
     "mode": "RGB"
   },
   {
-    "file": "social-web-png/pinterest-avatar-1000.png",
+    "file": "social-web-png/36-pinterest-avatar-1000.png",
     "width": 1000,
     "height": 1000,
     "mode": "RGB"
   },
   {
-    "file": "social-web-png/pinterest-avatar-512.png",
-    "width": 512,
-    "height": 512,
-    "mode": "RGB"
-  },
-  {
-    "file": "social-web-png/pinterest-cover-1600x900.png",
+    "file": "social-web-png/37-pinterest-cover-1600x900.png",
     "width": 1600,
     "height": 900,
     "mode": "RGB"
   },
   {
-    "file": "social-web-png/pinterest-pin-1000x1500.png",
+    "file": "social-web-png/38-pinterest-pin-1000x1500.png",
     "width": 1000,
     "height": 1500,
     "mode": "RGB"
   },
   {
-    "file": "social-web-png/pinterest-idea-pin-1080x1920.png",
+    "file": "social-web-png/39-pinterest-idea-pin-1080x1920.png",
     "width": 1080,
     "height": 1920,
     "mode": "RGB"
   },
   {
-    "file": "social-web-png/pinterest-board-ideas-600.png",
+    "file": "social-web-png/40-pinterest-board-master-600.png",
     "width": 600,
     "height": 600,
     "mode": "RGB"
   },
   {
-    "file": "social-web-png/pinterest-board-projects-600.png",
+    "file": "social-web-png/40-pinterest-board-grid-600.png",
     "width": 600,
     "height": 600,
     "mode": "RGB"
   },
   {
-    "file": "social-web-png/pinterest-board-design-600.png",
+    "file": "social-web-png/40-pinterest-board-pattern-600.png",
     "width": 600,
     "height": 600,
     "mode": "RGB"
   },
   {
-    "file": "social-web-png/pinterest-board-realization-600.png",
+    "file": "social-web-png/40-pinterest-board-carriers-600.png",
     "width": 600,
     "height": 600,
     "mode": "RGB"
   },
   {
-    "file": "social-web-png/website-home-desktop-1440x1760.png",
+    "file": "social-web-png/41-website-home-desktop.png",
     "width": 1440,
     "height": 1760,
     "mode": "RGB"
   },
   {
-    "file": "social-web-png/website-home-mobile-390x844.png",
+    "file": "social-web-png/42-website-home-mobile.png",
     "width": 390,
     "height": 844,
     "mode": "RGB"
   },
   {
-    "file": "social-web-png/website-home-mobile-780x1688@2x.png",
-    "width": 780,
-    "height": 1688,
-    "mode": "RGB"
-  },
-  {
-    "file": "social-web-png/website-og-1200x630.png",
+    "file": "social-web-png/43-website-og-1200x630.png",
     "width": 1200,
     "height": 630,
     "mode": "RGB"
   },
   {
-    "file": "social-web-png/website-favicon-512.png",
+    "file": "social-web-png/44-web-favicon-512.png",
     "width": 512,
     "height": 512,
     "mode": "RGBA"
   },
   {
-    "file": "social-web-png/website-favicon-192.png",
+    "file": "social-web-png/44-web-favicon-192.png",
     "width": 192,
     "height": 192,
     "mode": "RGBA"
   },
   {
-    "file": "social-web-png/website-apple-touch-icon-180.png",
+    "file": "social-web-png/44-web-favicon-64.png",
+    "width": 64,
+    "height": 64,
+    "mode": "RGBA"
+  },
+  {
+    "file": "social-web-png/44-web-favicon-32.png",
+    "width": 32,
+    "height": 32,
+    "mode": "RGBA"
+  },
+  {
+    "file": "social-web-png/44-web-favicon-16.png",
+    "width": 16,
+    "height": 16,
+    "mode": "RGBA"
+  },
+  {
+    "file": "social-web-png/apple-touch-icon-180.png",
     "width": 180,
     "height": 180,
     "mode": "RGBA"
   },
   {
-    "file": "social-web-png/website-favicon.ico",
-    "width": 256,
-    "height": 256,
-    "mode": "ICO 16/32/48/64/128/256"
+    "file": "social-web-png/favicon.ico",
+    "width": 48,
+    "height": 48,
+    "mode": "ICO 16/32/48"
   },
   {
-    "file": "social-web-png/email-signature-1200x400.png",
+    "file": "social-web-png/04-logo-badge-web.png",
+    "width": 1200,
+    "height": 360,
+    "mode": "RGB"
+  },
+  {
+    "file": "social-web-png/49-email-signature-1200x400.png",
     "width": 1200,
     "height": 400,
     "mode": "RGB"
   },
   {
-    "file": "social-web-png/email-signature-600x200.png",
+    "file": "social-web-png/49-email-signature-600x200.png",
     "width": 600,
     "height": 200,
     "mode": "RGB"

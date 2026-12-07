@@ -1,137 +1,231 @@
-# W-ПРОЕКТ — бренд-кит
+# W-ПРОЕКТ — векторный бренд-кит 2.0
 
-Полная векторная айдентика на основе приложенного JPEG: знак **W** (латиница), цветовая система, логотипы, паттерны, иконки, печатные и digital-носители.
+Исправленная сборка по структуре и производственной логике приложенного примера **SM-Production `00-brand-kit-overview.pdf`**. Фирменный знак W-ПРОЕКТ сохранён как отдельная айдентика: латинская **W**, две исходные цветовые маски, точные контуры из приложенного JPEG. Чужие логотипы, кубы, надписи и элементы SM в носители W не перенесены.
 
-**Состав:** 39 нумерованных SVG-носителей `01–39` + обзор `00` (всего 40 SVG), 24 PNG и 1 многослойный ICO для соцсетей/сайта, 40 PNG-превью, исходный JPEG, аудит векторизации, QA-отчёт, README и 5 ZIP-архивов.
+## Фактический состав
 
-## Быстрое скачивание
+| Блок | SVG | Содержание |
+|---|---:|---|
+| Vol. 1 | 14 | `00`, `01–13` — мастер-логотипы, W-модули, паттерны, стенд, ЧПУ, целостность логотипа |
+| Vol. 2 | 10 | `00b`, `14–22` — 12 арт-вариаций, 16 иконок, паттерны, композиции, два задника, два ролл-апа, полиграфия |
+| Vol. 3 | 10 | `00c`, `23–31` — полигональные элементы, low-poly, два бесшовных паттерна, CNC-панели |
+| Social / Web | 15 | `00d`, `32–44`, `49` — VK, Pinterest, сайт, Open Graph, favicon, email |
+| Производство и гайд | 5 | `45–48`, `50` — палитра/типографика, навигация, офисная полиграфия, краткий гайд, source → vector |
+| **Итого** | **54** | 54 SVG, 54 PNG-превью, 25 PNG экспортов, 1 ICO, README, QA, исходный JPEG и 5 ZIP |
 
-Прямые ссылки на архивы (GitHub Raw, скачивание без открытия SVG в браузере):
+Все SVG — чистая векторная графика. Live text, встроенные растровые изображения и внешние ресурсы отсутствуют; шрифтовые надписи на листах переведены в кривые.
+
+## Скачать архивы
+
+Прямые ссылки GitHub Raw:
 
 - [Полный бренд-кит W-ПРОЕКТ](https://raw.githubusercontent.com/wwwnik789-cyber/SM/arena/b5949c73-sm/w-proekt-brand/w-proekt-brand-all.zip)
-- [Мастер-логотипы, SVG 00–09 и 39](https://raw.githubusercontent.com/wwwnik789-cyber/SM/arena/b5949c73-sm/w-proekt-brand/w-proekt-logos-vector.zip)
-- [Бесшовные паттерны и 16 иконок, SVG 10–13](https://raw.githubusercontent.com/wwwnik789-cyber/SM/arena/b5949c73-sm/w-proekt-brand/w-proekt-patterns-icons.zip)
-- [Печать и производство, SVG 14–24](https://raw.githubusercontent.com/wwwnik789-cyber/SM/arena/b5949c73-sm/w-proekt-brand/w-proekt-print-production.zip)
-- [Social / Web, SVG 25–38 + PNG/ICO](https://raw.githubusercontent.com/wwwnik789-cyber/SM/arena/b5949c73-sm/w-proekt-brand/w-proekt-social-web-brand.zip)
+- [Мастер-логотипы и правила](https://raw.githubusercontent.com/wwwnik789-cyber/SM/arena/b5949c73-sm/w-proekt-brand/w-proekt-logos-vector.zip)
+- [Паттерны, модули и иконки](https://raw.githubusercontent.com/wwwnik789-cyber/SM/arena/b5949c73-sm/w-proekt-brand/w-proekt-patterns-icons.zip)
+- [Печать и производство](https://raw.githubusercontent.com/wwwnik789-cyber/SM/arena/b5949c73-sm/w-proekt-brand/w-proekt-print-production.zip)
+- [Social / Web + PNG/ICO](https://raw.githubusercontent.com/wwwnik789-cyber/SM/arena/b5949c73-sm/w-proekt-brand/w-proekt-social-web-brand.zip)
 
-## Исходный знак и точность
+Размеры и SHA-256 архивов фиксируются в `archive-manifest.json` после сборки.
+
+## Главный лист
+
+`00-brand-kit-overview.svg` — единая карта комплекта по логике референса. В сводном индексе `48-brand-guide-summary.svg` собран быстрый доступ ко всем разделам, включая `45–50`: точные мастер-логотипы `01–04`, геометрия W, палитра, автономные модули `05`, паттерны `06–08`, прозрачный hero `09`, рамки `10`, стенд `11`, производственные контуры `12`.
+
+`13-logo-integrity-clearspace.svg` — отдельный обязательный лист: конструкция охранного поля, фактические размерные линии, минимальные размеры, четыре разрешённых варианта и восемь запрещённых примеров.
+
+## Логотип: официальный состав и правила
+
+### Мастер-файлы
+
+- `01-logo-master-dark.svg` — двухцветный логотип для светлых фонов, `320×240 мм`.
+- `02-logo-master-white.svg` — белая надпись + CYAN W для тёмных фонов, `320×240 мм`.
+- `03-logo-master-solid.svg` — отдельный знак W, `320×240 мм`.
+- `04-logo-badge-web.svg` — веб-плашка и app-знак, `1200×360 px`.
+
+Официальный логотип состоит **только из исходных контуров JPEG**. В исходнике нет слогана. Поэтому в логотип, его охранное поле и вертикальные/горизонтальные lockup не добавляются «проектирование», «дизайн», «реализация», перечни услуг, город, дата, телефон, почта, сайт или другие новые надписи. Декоративный W-модуль допускается только снаружи охранного поля.
+
+### Охранное поле
+
+- `H` — высота знака W в конкретном размере.
+- `X = H/4`.
+- Свободное поле равно `X` сверху, снизу, слева и справа.
+- Внутри поля не размещаются текст, рамки, линии, паттерны, фотографии и другие логотипы.
+- На листе `13` указанное значение совпадает с фактически нарисованными размерными линиями.
+
+### Минимальные размеры
+
+- Знак W: **24 px / 8 мм по высоте**.
+- Полный горизонтальный логотип: **240 px / 30 мм по ширине**.
+- При меньшем размере использовать только знак W либо увеличить макет.
+
+### Разрешено
+
+1. Цветной мастер на светлом спокойном фоне.
+2. Белая надпись + CYAN W на тёмном спокойном фоне.
+3. Одноцветная версия без изменения пропорций.
+4. Отдельный знак W там, где полный логотип меньше минимального размера.
+
+### Запрещено
+
+1. Растягивать, сжимать, наклонять и поворачивать логотип.
+2. Менять NAVY/CYAN местами или заменять фирменные цвета.
+3. Перенабирать надпись шрифтом: официальная надпись уже входит в исходные кривые.
+4. Добавлять обводку, тень, свечение, градиент или рельеф к мастер-логотипу.
+5. Ставить логотип на пёстрый фон без спокойной подложки.
+6. Добавлять слоган, услуги, контакты и другие надписи в состав логотипа.
+7. Уменьшать ниже установленного минимума, обрезать или перекрывать знак.
+
+Файлы `14` и `24` содержат декоративные/арт-вариации. Они **не заменяют** официальные мастер-логотипы `01–03`.
+
+## Источник и точность векторизации
 
 - Исходник: `source-logo-original.jpeg`.
-- Точный контурный референс: `39-original-jpeg-vector-reference.svg`.
-- Мастер-знак: `03-logo-symbol-color.svg`.
-- Цвета определены по исходнику: **W NAVY `#061581`**, **W CYAN `#4DC6F7`**.
-- Пиксельное совпадение векторизации с JPEG на области исходной надписи: **99,60 %**.
-- IoU по цветовым маскам: NAVY **99,04 %**, CYAN **94,27 %**, белый фон **99,62 %**.
-- Подробные метрики: `vectorization-audit.json`; контрольный crop: `source-logo-crop-reference.png`.
+- Контрольный crop: `source-logo-crop-reference.png`.
+- Подробные метрики: `vectorization-audit.json`.
+- Совпадение пикселей: **99,60 %**.
+- IoU: NAVY **99,04 %**, CYAN **94,27 %**, белый фон **99,62 %**.
+- Используется латинская **W**, а не кириллическая буква.
 
-В проекте используется латинская **W**. Все надписи в SVG переведены в кривые: внешние шрифты, изображения и сетевые ресурсы не требуются.
+## Цвет и типографика
 
-## Базовая система
+Отдельный лист `45-color-typography.svg` содержит шесть цветовых токенов, кириллический и латинский алфавиты Unbounded, текстовую шкалу Manrope и правила набора. Фирменная надпись при этом всегда берётся из исходных кривых, а не перенабирается шрифтом.
 
 | Назначение | Значение |
 |---|---|
-| Основной цвет | W NAVY `#061581` / RGB 6 21 129 |
-| Акцентный цвет | W CYAN `#4DC6F7` / RGB 77 198 247 |
-| Тёмный фон | DEEP `#070C22` |
-| Светлый фон | ICE `#F5FAFF` |
-| Дополнительный голубой | SKY `#EAF6FE` |
-| Текст на светлом | INK `#080E2A` |
-| Заголовки | Unbounded, Bold / SemiBold |
-| Основной текст | Manrope, Regular / Medium / SemiBold |
-| Охранное поле | X = 1/4 ширины знака W с каждой стороны |
-| Минимальный знак | 24 px по высоте |
-| Минимальный горизонтальный логотип | 240 px по ширине |
+| W NAVY | `#061581` / RGB 6 21 129 |
+| W CYAN | `#4DC6F7` / RGB 77 198 247 |
+| DEEP | `#070C22` |
+| INK | `#080E2A` |
+| SKY | `#EAF6FE` |
+| ICE | `#F5FAFF` |
+| WHITE | `#FFFFFF` |
+| Заголовки | Unbounded, контуры |
+| Основной текст | Manrope, контуры |
 
-Логотип масштабируется только пропорционально. Нельзя менять местами NAVY/CYAN, растягивать знак, добавлять обводку, тень, свечение или помещать элементы внутрь охранного поля.
+Цвета дополнительных декоративных оттенков не заменяют два исходных цвета логотипа.
 
-## Состав SVG
+## Бесшовные паттерны 2×2
 
-| Файл | Носитель |
-|---|---|
-| `00-brand-kit-overview.svg` | Общая обзорная карта комплекта |
-| `01-logo-horizontal-dark.svg` | Горизонтальный логотип для светлых фонов |
-| `02-logo-horizontal-white.svg` | Горизонтальный логотип для тёмных фонов |
-| `03-logo-symbol-color.svg` | Основной цветной знак W |
-| `04-logo-symbol-mono.svg` | NAVY, белый и CYAN монохромные знаки |
-| `05-logo-vertical-lockups.svg` | Две вертикальные версии логотипа |
-| `06-logo-construction-clearspace.svg` | Конструкция, охранное поле, минимальные размеры |
-| `07-logo-variations-12.svg` | 12 вариантов логотипа |
-| `08-colors-typography.svg` | Палитра, Unbounded/Manrope, UI-примеры |
-| `09-graphic-elements-kit.svg` | Масштабные W, рамки, разделители, элементы паттерна |
-| `10-pattern-w-dark-seamless.svg` | Тёмный бесшовный тайл 600×600 мм |
-| `11-pattern-w-light-seamless.svg` | Светлый бесшовный тайл 600×600 мм |
-| `12-pattern-w-ribbon-seamless.svg` | Ленточный бесшовный тайл 600×600 мм |
-| `13-service-icons-16.svg` | 16 иконок проектного процесса |
-| `14-stationery-business-cards.svg` | Визитки 90×50 мм, тёмная/светлая, лицо/оборот |
-| `15-print-letterhead-envelope.svg` | Фирменный бланк A4 и конверт DL |
-| `16-badges-stickers-lanyards.svg` | Бейджи, стикеры, ланьярд |
-| `17-presentation-folder-notebook.svg` | Папка A4, блокнот A5, ручка |
-| `18-brand-frames-dividers.svg` | Рамки 16:9, 1:1, 4:5, lower thirds, разделители |
-| `19-signage-wayfinding.svg` | Вывеска ресепшн, направления, номера помещений |
-| `20-stand-backdrop-5x3.svg` | Задник стенда 1500×900 мм |
-| `21-rollup-banner-85x200.svg` | Ролл-ап 850×2000 мм |
-| `22-presswall-step-repeat.svg` | Пресс-волл 1200×800 мм, повтор логотипов |
-| `23-cnc-signage-contours.svg` | ЧПУ-контуры и гравировка, 1:1 мм |
-| `24-brand-guidelines-summary.svg` | Краткий бренд-гайд |
-| `25-social-web-overview.svg` | Обзор digital-носителей |
-| `26-vk-avatar-1000.svg` | VK avatar, 1000×1000 |
-| `27-vk-cover-1590x530.svg` | VK cover, 1590×530 + скрытая safe-zone |
-| `28-vk-post-1080.svg` | VK post, 1080×1080 |
-| `29-vk-story-1080x1920.svg` | VK story, 1080×1920 + скрытая safe-zone |
-| `30-pinterest-avatar-1000.svg` | Pinterest avatar, 1000×1000 |
-| `31-pinterest-cover-1600x900.svg` | Pinterest cover, 1600×900 + скрытая safe-zone |
-| `32-pinterest-pin-1000x1500.svg` | Pinterest Pin, 1000×1500 |
-| `33-pinterest-board-covers-600.svg` | 4 обложки Pinterest boards, по 600×600 |
-| `34-website-home-desktop.svg` | Главная страница desktop, 1440×1760 |
-| `35-website-home-mobile.svg` | Главная страница mobile, 390×844 |
-| `36-website-og-1200x630.svg` | Open Graph, 1200×630 |
-| `37-web-favicon-512.svg` | Favicon, 512×512 |
-| `38-email-signature-template.svg` | Email-подпись, 1200×400 |
-| `39-original-jpeg-vector-reference.svg` | Точная векторизация исходной надписи JPEG |
+Проверены восемь самостоятельных тайлов `600×600 мм`:
 
-## PNG/ICO для соцсетей и сайта
+- `06` — тёмный W;
+- `07` — контурный W;
+- `16` — W wave;
+- `17` — светлый W;
+- `18` — VIP monogram;
+- `25` — low-poly mesh;
+- `26` — hex facets;
+- `27` — Voronoi.
 
-Каталог `social-web-png/`:
+Для каждого создана реальная сборка 2×2. Контрольный контактный лист: `qa/patterns-2x2-seam-test.png`; отдельные 2×2 для `25` и `27`: `qa/25-pattern-lowpoly-mesh-seamless-2x2.png`, `qa/27-pattern-voronoi-cyan-dark-2x2.png`. Метрики: `qa/seam-metrics.json`. Критерий: средний цветовой скачок на границе меньше 2 уровней RGB и коэффициент скачка к внутренней детализации меньше 0,6. Все восемь тестов пройдены.
 
-- VK: аватар 1000/512, обложка 1590×530, отдельная safe-zone 1196×400, пост 1080×1080, story 1080×1920.
-- Pinterest: аватар 1000/512, обложка 1600×900, Pin 1000×1500, Idea Pin 1080×1920, четыре обложки досок 600×600.
-- Сайт: desktop 1440×1760, mobile 390×844 и 780×1688 @2x, Open Graph 1200×630.
-- Иконки: PNG 512/192, Apple Touch Icon 180, `website-favicon.ico` с размерами 16/32/48/64/128/256.
-- Email: подпись 1200×400 и 600×200.
-
-Фактические размеры перечислены в `social-web-png/export-manifest.json`.
+`08` — не бесшовный тайл, а пресс-волл `1200×800 мм` с шагом повторения `300×200 мм`.
 
 ## Печать и производство
 
-- SVG `20–23` имеют физические размеры в миллиметрах и viewBox 1:1 в миллиметровых единицах.
-- SVG `10–12` — квадратные бесшовные тайлы 600×600 мм. При повторении 2×2 швы отсутствуют; метрики в `qa-report.json`.
-- В `23-cnc-signage-contours.svg`: красный `#E3060F` — рез `0,35 мм`; синий `#0077CC` — гравировка; табличка 460×440 мм, 4 отверстия Ø10 мм.
-- Скрытые направляющие `guides-*` (`display:none`) обозначают безопасные зоны digital/печати и не выводятся на печать.
-- Перед типографской печатью выполните стандартную prepress-проверку: CMYK-профиль, вылеты, припуски под резку/фальцовку и требования конкретного подрядчика.
+Физические размеры `width`/`height` в миллиметрах и viewBox в масштабе 1:1 заданы у 20 SVG:
+
+| Носитель | Размер |
+|---|---|
+| Задники `11`, `20` | `1500×900 мм`, 5:3 |
+| Два ролл-апа `21` | 2 отдельных полотна `850×2000 мм`, общий лист с промежутком |
+| Два low-poly задника `30` | 2 полотна `1500×900 мм`, лист `1500×1860 мм` |
+| Пресс-волл `08` | `1200×800 мм`, шаг `300×200 мм` |
+| ЧПУ / лазер / плоттер `12`, `31` | `1000×600` и `1200×800 мм`, 1:1 |
+| Паттерны `06`, `07`, `16`, `17`, `18`, `25`, `26`, `27` | `600×600 мм` |
+| Мастера `01–03` | `320×240 мм` |
+| Навигация `46` | `1000×700 мм`, таблички 1:1 |
+| Офисная полиграфия `47` | `1000×700 мм`, A4/A5/DL и визитки 1:1 |
+
+В `12` и `31` красный `#E3060F` обозначает рез, синий `#0077CC` — гравировку/V-groove. В `31` минимальный зазор между разнесёнными контурами — **6 мм**. Скрытые группы `guides-*` (`display:none`) показывают безопасные зоны и не выводятся на печать.
+
+Перед запуском в типографию необходимо выполнить стандартный prepress: CMYK-профиль, вылеты, припуски, компенсацию реза и требования конкретного подрядчика.
+
+## Social / Web
+
+В `social-web-png/` находятся 25 PNG и `favicon.ico`:
+
+- VK: `1000×1000`, `1590×530`, `1080×1080`, `1080×1920`;
+- Pinterest: `1000×1000`, `1600×900`, `1000×1500`, `1080×1920`, четыре обложки `600×600`;
+- сайт: desktop `1440×1760`, mobile `390×844`, OG `1200×630`;
+- favicon: `512`, `192`, `64`, `32`, `16 px`, Apple Touch Icon `180 px`;
+- ICO: слои `16/32/48 px`;
+- email: редактируемая подпись `1200×400` и `600×200 px`;
+- обзор digital-системы и веб-плашка.
+
+Фактические имена и размеры перечислены в `social-web-png/export-manifest.json`. Скрытые safe-zone предусмотрены для VK cover/story, Pinterest cover/Idea Pin.
+
+## Карта SVG
+
+| № | Файл / назначение |
+|---|---|
+| 00 | `00-brand-kit-overview.svg` — общая карта |
+| 00b | `00b-brand-kit-vol2-overview.svg` — обзор Vol. 2 |
+| 00c | `00c-brand-kit-vol3-polygons-overview.svg` — обзор Vol. 3 |
+| 00d | `00d-social-web-brand-overview.svg` — обзор Social / Web |
+| 01 | `01-logo-master-dark.svg` — цветной мастер |
+| 02 | `02-logo-master-white.svg` — белый мастер |
+| 03 | `03-logo-master-solid.svg` — знак W |
+| 04 | `04-logo-badge-web.svg` — веб-плашка |
+| 05 | `05-w-elements-kit.svg` — 12 автономных W-модулей |
+| 06 | `06-pattern-w-seamless-dark.svg` — тёмный паттерн |
+| 07 | `07-pattern-w-seamless-wireframe.svg` — контурный паттерн |
+| 08 | `08-pattern-presswall-step-repeat.svg` — пресс-волл |
+| 09 | `09-composition-w-cluster-hero.svg` — прозрачный hero |
+| 10 | `10-frames-corners-dividers.svg` — рамки и разделители |
+| 11 | `11-backdrop-stand-banner-5x3.svg` — тёмный задник 5×3 |
+| 12 | `12-cnc-plotter-contours-w.svg` — ЧПУ/лазер/плоттер |
+| 13 | `13-logo-integrity-clearspace.svg` — охранное поле, размеры, 4 «можно», 8 «нельзя» |
+| 14 | `14-w-art-styles-variations.svg` — 12 декоративных арт-вариаций |
+| 15 | `15-service-icons-w-16.svg` — 16 иконок |
+| 16 | `16-pattern-w-wave-seamless.svg` — W wave |
+| 17 | `17-pattern-light-luxury-seamless.svg` — светлый паттерн |
+| 18 | `18-pattern-w-monogram-vip.svg` — VIP-монограмма |
+| 19 | `19-compositions-w-clusters-4.svg` — 4 W-композиции |
+| 20 | `20-backdrop-stand-banner-5x3-light.svg` — светлый задник 5×3 |
+| 21 | `21-rollup-banner-85x200-duo.svg` — два ролл-апа 85×200 см |
+| 22 | `22-print-stationery-merch-kit.svg` — визитки, бейджи, стикеры, мерч |
+| 23 | `23-polygon-shapes-kit-12.svg` — 12 полигональных примитивов |
+| 24 | `24-polygon-logo-badges-12.svg` — 12 декоративных рамок/бейджей |
+| 25 | `25-pattern-lowpoly-mesh-seamless.svg` — low-poly mesh |
+| 26 | `26-pattern-hex-facets-seamless.svg` — hex facets |
+| 27 | `27-pattern-voronoi-cyan-dark.svg` — Voronoi |
+| 28 | `28-polygon-frames-dividers-ui.svg` — рамки, маски, UI |
+| 29 | `29-polygon-compositions-hero-4.svg` — 4 low-poly композиции |
+| 30 | `30-polygon-backdrop-stand-5x3-duo.svg` — два low-poly задника |
+| 31 | `31-polygon-cnc-wall-panels.svg` — CNC-панели 15 + 15 + 15 элементов |
+| 32 | `32-vk-avatar-1000.svg` — VK avatar |
+| 33 | `33-vk-cover-1590x530.svg` — VK cover + safe zone |
+| 34 | `34-vk-post-1080.svg` — VK post |
+| 35 | `35-vk-story-1080x1920.svg` — VK story + safe zone |
+| 36 | `36-pinterest-avatar-1000.svg` — Pinterest avatar |
+| 37 | `37-pinterest-cover-1600x900.svg` — Pinterest cover + safe zone |
+| 38 | `38-pinterest-pin-1000x1500.svg` — Pinterest Pin |
+| 39 | `39-pinterest-idea-pin-1080x1920.svg` — Idea Pin + safe zone |
+| 40 | `40-pinterest-board-covers-600.svg` — четыре обложки 600×600 |
+| 41 | `41-website-home-desktop.svg` — desktop 1440×1760 |
+| 42 | `42-website-home-mobile.svg` — mobile 390×844 |
+| 43 | `43-website-og-1200x630.svg` — Open Graph |
+| 44 | `44-web-favicon-512.svg` — favicon master |
+| 45 | `45-color-typography.svg` — палитра, Unbounded/Manrope, шкала |
+| 46 | `46-navigation-wayfinding-1to1.svg` — ресепшн, указатели, таблички |
+| 47 | `47-office-print-1to1.svg` — A4, DL, папка, A5, визитки, бейдж, ручка, ланьярд |
+| 48 | `48-brand-guide-summary.svg` — краткий гайд на одной странице |
+| 49 | `49-email-signature-template.svg` — редактируемая email-подпись |
+| 50 | `50-source-vector-reference.svg` — исходные кривые и метрики |
 
 ## Технический контроль
 
-`qa-report.json` фиксирует:
+`qa-report.json` содержит автоматические проверки, включая:
 
-- 40/40 SVG успешно разобраны как XML;
-- нет дублирующихся ID, битых внутренних ссылок, live text и внешних ресурсов;
-- все тексты переведены в кривые;
-- 24 PNG и ICO открываются, размеры соответствуют манифесту;
-- 40 превью созданы;
-- физические размеры печатных носителей соответствуют заявленным;
-- бесшовные паттерны проходят проверку границ.
+- 54/54 SVG разбираются как XML;
+- уникальные ID и отсутствие битых `url(#…)` / `href="#…"`;
+- отсутствие live text, встроенных изображений, внешних ресурсов, `NaN` и `Infinity`;
+- соответствие 54 PNG-превью набору SVG;
+- 20 SVG с физическими размерами в миллиметрах;
+- 25 PNG и ICO открываются, размеры соответствуют манифесту;
+- 8 паттернов прошли реальный 2×2 seam-тест;
+- прозрачный hero не обрезан по краям;
+- исходная метрика векторизации сохранена и зафиксирована.
 
-Каталог `previews/` предназначен для быстрого просмотра и не заменяет исходные SVG.
-
-## Прямые ссылки на основные SVG
-
-Базовый URL: `https://raw.githubusercontent.com/wwwnik789-cyber/SM/arena/b5949c73-sm/w-proekt-brand/`
-
-- [00 — обзор бренд-кита](https://raw.githubusercontent.com/wwwnik789-cyber/SM/arena/b5949c73-sm/w-proekt-brand/00-brand-kit-overview.svg)
-- [03 — цветной знак W](https://raw.githubusercontent.com/wwwnik789-cyber/SM/arena/b5949c73-sm/w-proekt-brand/03-logo-symbol-color.svg)
-- [07 — 12 вариаций](https://raw.githubusercontent.com/wwwnik789-cyber/SM/arena/b5949c73-sm/w-proekt-brand/07-logo-variations-12.svg)
-- [24 — краткий бренд-гайд](https://raw.githubusercontent.com/wwwnik789-cyber/SM/arena/b5949c73-sm/w-proekt-brand/24-brand-guidelines-summary.svg)
-- [25 — Social/Web overview](https://raw.githubusercontent.com/wwwnik789-cyber/SM/arena/b5949c73-sm/w-proekt-brand/25-social-web-overview.svg)
-- [34 — сайт desktop](https://raw.githubusercontent.com/wwwnik789-cyber/SM/arena/b5949c73-sm/w-proekt-brand/34-website-home-desktop.svg)
-- [35 — сайт mobile](https://raw.githubusercontent.com/wwwnik789-cyber/SM/arena/b5949c73-sm/w-proekt-brand/35-website-home-mobile.svg)
-- [39 — исходная надпись JPEG, векторный референс](https://raw.githubusercontent.com/wwwnik789-cyber/SM/arena/b5949c73-sm/w-proekt-brand/39-original-jpeg-vector-reference.svg)
+Итог последней проверки: **PASS, 107/107, ошибок нет**.

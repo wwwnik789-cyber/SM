@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "archives": {
+    "w-proekt-brand-all.zip": {
+      "testzip": "PASS",
+      "required_entries": 10,
+      "missing": [],
+      "entries": 145,
+      "pass": true
+    },
+    "w-proekt-logos-vector.zip": {
+      "testzip": "PASS",
+      "required_entries": 8,
+      "missing": [],
+      "entries": 21,
+      "pass": true
+    },
+    "w-proekt-patterns-icons.zip": {
+      "testzip": "PASS",
+      "required_entries": 5,
+      "missing": [],
+      "entries": 43,
+      "pass": true
+    },
+    "w-proekt-print-production.zip": {
+      "testzip": "PASS",
+      "required_entries": 8,
+      "missing": [],
+      "entries": 28,
+      "pass": true
+    },
+    "w-proekt-social-web-brand.zip": {
+      "testzip": "PASS",
+      "required_entries": 8,
+      "missing": [],
+      "entries": 59,
+      "pass": true
+    }
+  }
+}
