@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="512" height="512" viewBox="0 0 512 512">
+  <title>SM-Production — WEBSITE / FAVICON + APP ICON</title>
+  <defs>
+    <linearGradient id="fav_gold_front" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7CA57"/>
+      <stop offset="52%" stop-color="#DD9818"/>
+      <stop offset="100%" stop-color="#9E6806"/>
+    </linearGradient>
+    <linearGradient id="fav_gold_top" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE694"/>
+      <stop offset="100%" stop-color="#E5A220"/>
+    </linearGradient>
+    <linearGradient id="fav_gold_foil_tile" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C4820A"/>
+      <stop offset="25%" stop-color="#FFE692"/>
+      <stop offset="50%" stop-color="#E4A320"/>
+      <stop offset="75%" stop-color="#FFE182"/>
+      <stop offset="100%" stop-color="#C4820A"/>
+    </linearGradient>
+    <linearGradient id="fav_gold_foil" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF0A8"/>
+      <stop offset="28%" stop-color="#E5A422"/>
+      <stop offset="55%" stop-color="#FFDF7A"/>
+      <stop offset="80%" stop-color="#B97B09"/>
+      <stop offset="100%" stop-color="#F5C249"/>
+    </linearGradient>
+    <linearGradient id="fav_vio_front" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#B077FF"/>
+      <stop offset="55%" stop-color="#8940E5"/>
+      <stop offset="100%" stop-color="#531CA3"/>
+    </linearGradient>
+    <linearGradient id="fav_vio_top" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DEC2FF"/>
+      <stop offset="100%" stop-color="#A667F7"/>
+    </linearGradient>
+    <linearGradient id="fav_vio_side" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5B20AD"/>
+      <stop offset="100%" stop-color="#250B4E"/>
+    </linearGradient>
+    <linearGradient id="fav_vio_gold_line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8940E5" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#AD72FF" stop-opacity="0.95"/>
+      <stop offset="52%" stop-color="#F5C249" stop-opacity="0.98"/>
+      <stop offset="80%" stop-color="#DD9818" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#DD9818" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fav_gold_h_line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#DD9818" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#F5C249" stop-opacity="0.95"/>
+      <stop offset="75%" stop-color="#DD9818" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#DD9818" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fav_gold_vio_bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#DD9818"/>
+      <stop offset="50%" stop-color="#F5C249"/>
+      <stop offset="100%" stop-color="#8940E5"/>
+    </linearGradient>
+    <linearGradient id="fav_vio_gold_diag" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8940E5"/>
+      <stop offset="55%" stop-color="#4B1B94"/>
+      <stop offset="100%" stop-color="#DD9818"/>
+    </linearGradient>
+    <linearGradient id="fav_web_pill" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#8940E5" stop-opacity="0.135"/>
+      <stop offset="100%" stop-color="#8940E5" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="fav_chrome_grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8F7FC"/>
+      <stop offset="28%" stop-color="#9A85C4"/>
+      <stop offset="52%" stop-color="#211834"/>
+      <stop offset="74%" stop-color="#DFC4FF"/>
+      <stop offset="100%" stop-color="#F5C249"/>
+    </linearGradient>
+    <linearGradient id="fav_light_canvas" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F1EDE4"/>
+      <stop offset="52%" stop-color="#F8F6F1"/>
+      <stop offset="100%" stop-color="#EFE8FA"/>
+    </linearGradient>
+    <linearGradient id="fav_dark_canvas" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#170B2F"/>
+      <stop offset="48%" stop-color="#0A0712"/>
+      <stop offset="100%" stop-color="#130926"/>
+    </linearGradient>
+    <radialGradient id="fav_glow_vio" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8940E5" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#09070F" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fav_glow_gold" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F5C249" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#09070F" stop-opacity="0"/>
+    </radialGradient>
+    
+    <pattern id="fav_grid" width="88" height="88" patternUnits="userSpaceOnUse">
+      <path d="M88 0L0 88" fill="none" stroke="#AD72FF" stroke-opacity="0.07" stroke-width="1"/>
+      <path d="M0 0L88 88" fill="none" stroke="#F5C249" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fav_btn" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8940E5"/>
+      <stop offset="100%" stop-color="#AD72FF"/>
+    </linearGradient>
+    <linearGradient id="fav_btn_gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5C249"/>
+      <stop offset="100%" stop-color="#DD9818"/>
+    </linearGradient></defs>
+<g id="fav-favicon"><rect x="16" y="16" width="480" height="480" rx="104" fill="url(#fav_dark_canvas)" stroke="#8940E5" stroke-opacity="0.55" stroke-width="4"/><path d="M256 48L425.7 146L425.7 342L256 440L86.3 342L86.3 146Z" fill="none" stroke="#AD72FF" stroke-width="3" stroke-opacity="0.35"/><g id="fav-logo-02" transform="translate(-49.45,107.73) scale(1.90909)"><path d="M196.977 132.824L196.977 82.957C196.977 82.022 197.735 81.263 198.67 81.263C199.605 81.263 200.363 82.022 200.363 82.957L200.363 132.824L222.758 132.824L222.758 58.869L148.803 58.869L148.803 82.957L148.803 132.824L171.196 132.824L171.196 82.957C171.196 82.022 171.954 81.263 172.889 81.263C173.824 81.263 174.582 82.022 174.582 82.957L174.582 132.824L196.977 132.824ZM251.926 31.418L251.926 108.736C251.926 109.17 251.76 109.603 251.43 109.934L225.677 135.686L225.669 135.694L225.655 135.71L225.649 135.715L225.64 135.723L225.625 135.738L225.62 135.744L225.61 135.752L225.594 135.767L225.591 135.771L225.579 135.781L225.564 135.794L225.561 135.798L225.549 135.808L225.532 135.821L225.528 135.825L225.517 135.835L225.5 135.847L225.498 135.85L225.483 135.86L225.467 135.872L225.466 135.874L225.45 135.886L225.434 135.898L225.432 135.898L225.417 135.91L225.4 135.921L225.398 135.921L225.383 135.933L225.364 135.943L225.347 135.955L225.33 135.965L225.329 135.965L225.312 135.977L225.295 135.986L225.293 135.987L225.274 135.998L225.259 136.006L225.256 136.008L225.237 136.018L225.222 136.026L225.218 136.026L225.2 136.037L225.186 136.043L225.181 136.047L225.163 136.055L225.149 136.062L225.144 136.064L225.124 136.072L225.11 136.079L225.105 136.081L225.085 136.089L225.073 136.094L225.066 136.096L225.046 136.104L225.034 136.108L225.025 136.111L225.007 136.118L224.995 136.123L224.986 136.125L224.966 136.131L224.956 136.135L224.946 136.138L224.926 136.143L224.915 136.147L224.904 136.15L224.883 136.155L224.875 136.158L224.863 136.16L224.843 136.165L224.834 136.169L224.821 136.17L224.8 136.175L224.793 136.177L224.78 136.179L224.758 136.184L224.751 136.184L224.738 136.187L224.716 136.191L224.709 136.191L224.694 136.194L224.672 136.197L224.666 136.197L224.651 136.199L224.629 136.202L224.624 136.202L224.607 136.204L224.585 136.206L224.582 136.206L224.563 136.208L224.541 136.209L224.539 136.209L224.519 136.209L224.497 136.211L224.495 136.211L224.473 136.211L224.451 136.211L198.67 136.211L172.889 136.211L147.109 136.211L69.767 136.211C68.833 136.211 68.074 135.452 68.074 134.518L68.074 57.176L68.074 57.154L68.076 57.132L68.076 57.11L68.077 57.089L68.077 57.086L68.077 57.064L68.079 57.045L68.079 57.043L68.082 57.021L68.082 57.003L68.084 56.999L68.086 56.977L68.088 56.961L68.089 56.955L68.093 56.933L68.094 56.918L68.094 56.913L68.098 56.891L68.101 56.876L68.103 56.869L68.106 56.849L68.11 56.835L68.11 56.827L68.115 56.806L68.118 56.793L68.12 56.784L68.125 56.764L68.128 56.752L68.13 56.744L68.135 56.723L68.138 56.712L68.142 56.703L68.147 56.683L68.15 56.673L68.154 56.662L68.16 56.642L68.164 56.634L68.167 56.622L68.174 56.602L68.177 56.593L68.182 56.581L68.189 56.563L68.193 56.556L68.198 56.542L68.204 56.522L68.208 56.517L68.213 56.503L68.221 56.485L68.225 56.48L68.23 56.464L68.24 56.446L68.242 56.442L68.248 56.427L68.259 56.408L68.26 56.405L68.269 56.39L68.277 56.371L68.279 56.37L68.287 56.353L68.298 56.336L68.299 56.332L68.309 56.317L68.32 56.298L68.33 56.281L68.342 56.263L68.353 56.246L68.364 56.229L68.365 56.229L68.375 56.212L68.387 56.195L68.387 56.193L68.401 56.178L68.411 56.163L68.413 56.161L68.426 56.144L68.436 56.131L68.438 56.127L68.452 56.112L68.462 56.099L68.463 56.095L68.477 56.08L68.487 56.068L68.491 56.063L68.504 56.048L68.514 56.038L68.519 56.033L68.533 56.017L68.541 56.007L68.546 56.002L68.562 55.989L68.57 55.978L68.577 55.973L68.59 55.958L68.599 55.95L94.351 30.199C94.682 29.867 95.115 29.703 95.549 29.703L250.209 29.703L250.233 29.703C251.167 29.703 251.926 30.46 251.926 31.396L251.926 31.418ZM248.539 108.037L248.539 35.484L226.145 57.877L226.145 130.43L248.539 108.037ZM173.47 33.089L246.145 33.089L223.75 55.482L151.178 55.482L173.47 33.089ZM146.413 55.482L168.705 33.089L96.25 33.089L73.855 55.482L146.413 55.482ZM145.416 58.869L71.461 58.869L71.461 106.786L121.337 107.05C122.266 107.053 123.02 107.812 123.016 108.743C123.013 109.674 122.253 110.426 121.323 110.423L71.461 110.159L71.461 132.824L145.416 132.824L145.416 84.65L95.549 84.65C94.614 84.65 93.855 83.892 93.855 82.957C93.855 82.022 94.614 81.263 95.549 81.263L145.416 81.263L145.416 58.869Z" fill="#FFFFFF" fill-rule="evenodd"/></g><rect x="156" y="404" width="200" height="8" rx="4" fill="url(#fav_gold_h_line)"/></g>
+</svg>
