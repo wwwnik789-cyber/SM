@@ -21,8 +21,28 @@
     "required_reading": "WПРОЕКТЕ",
     "previous_reading": "WРОЕКТЕ",
     "added_glyph": "Cyrillic П before existing Р",
-    "method": "W and all original letters retain extracted curves; П uses the same measured stem/bar geometry; wordmark shifted +190 units",
+    "method": "W and all six original letters retain extracted curves and are shifted +190 units; a proper Cyrillic П is inserted at x=1027 before Р at x=1217. The earlier trial glyph that duplicated the Р contour is not used.",
     "coordinate_system": "2410 × 620 (was 2220 × 620)",
-    "files_updated": 35
+    "files_updated": 35,
+    "reading_order": "W · П · Р · О · Е · К · Т · Е",
+    "letter_x_positions_after_W": [
+      1027,
+      1217,
+      1403,
+      1645,
+      1828,
+      2027,
+      2230
+    ],
+    "rendered_hole_areas_after_W": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "logo_instances_updated": 128
   }
 }

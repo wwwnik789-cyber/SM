@@ -1,5 +1,5 @@
 {
-  "version": "W-ПРОЕКТ / WПРОЕКТЕ spelling correction",
+  "version": "W-ПРОЕКТ / WПРОЕКТЕ corrected letter order and shapes",
   "checks": {
     "svg_count_54": {
       "pass": true,
@@ -15,18 +15,6 @@
         "missing": [],
         "extra": []
       }
-    },
-    "spelling_P_path_present": {
-      "pass": true,
-      "detail": null
-    },
-    "original_letters_shifted_for_P": {
-      "pass": true,
-      "detail": null
-    },
-    "logo_master_propagated_to_35_sheets": {
-      "pass": true,
-      "detail": 35
     },
     "xml_parse_all": {
       "pass": true,
@@ -48,24 +36,240 @@
       "pass": true,
       "detail": []
     },
+    "no_external_resources": {
+      "pass": true,
+      "detail": []
+    },
     "no_nan_or_infinity": {
       "pass": true,
       "detail": []
     },
-    "master_02_white_plus_cyan": {
+    "master_reading_7_letters_after_W": {
       "pass": true,
       "detail": [
-        "#FFFFFF",
-        "#4DC6F7"
+        [
+          1027,
+          269,
+          1196,
+          491
+        ],
+        [
+          1217,
+          269,
+          1386,
+          491
+        ],
+        [
+          1403,
+          264,
+          1620,
+          494
+        ],
+        [
+          1645,
+          269,
+          1802,
+          492
+        ],
+        [
+          1828,
+          268,
+          2019,
+          491
+        ],
+        [
+          2027,
+          268,
+          2207,
+          491
+        ],
+        [
+          2230,
+          268,
+          2385,
+          491
+        ]
       ]
     },
-    "master_01_new_scale_2410": {
+    "master_letter_order_bboxes": {
       "pass": true,
-      "detail": null
+      "detail": [
+        1027,
+        1217,
+        1403,
+        1645,
+        1828,
+        2027,
+        2230
+      ]
     },
-    "master_02_new_scale_2410": {
+    "proper_P_no_hole": {
       "pass": true,
-      "detail": null
+      "detail": 0
+    },
+    "proper_R_has_hole": {
+      "pass": true,
+      "detail": 1
+    },
+    "letters_no_overlap": {
+      "pass": true,
+      "detail": []
+    },
+    "no_duplicate_W_components": {
+      "pass": true,
+      "detail": {
+        "W_components": 2,
+        "all_components": 9
+      }
+    },
+    "proper_P_instances_128": {
+      "pass": true,
+      "detail": 128
+    },
+    "propagation_35_sheets": {
+      "pass": true,
+      "detail": [
+        [
+          "00-brand-kit-overview.svg",
+          13
+        ],
+        [
+          "00b-brand-kit-vol2-overview.svg",
+          9
+        ],
+        [
+          "00c-brand-kit-vol3-polygons-overview.svg",
+          2
+        ],
+        [
+          "00d-social-web-brand-overview.svg",
+          14
+        ],
+        [
+          "01-logo-master-dark.svg",
+          1
+        ],
+        [
+          "02-logo-master-white.svg",
+          1
+        ],
+        [
+          "04-logo-badge-web.svg",
+          1
+        ],
+        [
+          "08-pattern-presswall-step-repeat.svg",
+          16
+        ],
+        [
+          "10-frames-corners-dividers.svg",
+          2
+        ],
+        [
+          "11-backdrop-stand-banner-5x3.svg",
+          2
+        ],
+        [
+          "12-cnc-plotter-contours-w.svg",
+          1
+        ],
+        [
+          "13-logo-integrity-clearspace.svg",
+          19
+        ],
+        [
+          "19-compositions-w-clusters-4.svg",
+          1
+        ],
+        [
+          "20-backdrop-stand-banner-5x3-light.svg",
+          2
+        ],
+        [
+          "21-rollup-banner-85x200-duo.svg",
+          2
+        ],
+        [
+          "22-print-stationery-merch-kit.svg",
+          2
+        ],
+        [
+          "24-polygon-logo-badges-12.svg",
+          8
+        ],
+        [
+          "28-polygon-frames-dividers-ui.svg",
+          1
+        ],
+        [
+          "30-polygon-backdrop-stand-5x3-duo.svg",
+          4
+        ],
+        [
+          "31-polygon-cnc-wall-panels.svg",
+          1
+        ],
+        [
+          "33-vk-cover-1590x530.svg",
+          1
+        ],
+        [
+          "34-vk-post-1080.svg",
+          1
+        ],
+        [
+          "35-vk-story-1080x1920.svg",
+          1
+        ],
+        [
+          "37-pinterest-cover-1600x900.svg",
+          1
+        ],
+        [
+          "38-pinterest-pin-1000x1500.svg",
+          1
+        ],
+        [
+          "39-pinterest-idea-pin-1080x1920.svg",
+          2
+        ],
+        [
+          "41-website-home-desktop.svg",
+          2
+        ],
+        [
+          "42-website-home-mobile.svg",
+          1
+        ],
+        [
+          "43-website-og-1200x630.svg",
+          1
+        ],
+        [
+          "45-color-typography.svg",
+          1
+        ],
+        [
+          "46-navigation-wayfinding-1to1.svg",
+          1
+        ],
+        [
+          "47-office-print-1to1.svg",
+          5
+        ],
+        [
+          "48-brand-guide-summary.svg",
+          6
+        ],
+        [
+          "49-email-signature-template.svg",
+          1
+        ],
+        [
+          "50-source-vector-reference.svg",
+          1
+        ]
+      ]
     },
     "raster_manifest_entries_26": {
       "pass": true,
@@ -77,7 +281,7 @@
     },
     "raster_count_25_png_1_ico": {
       "pass": true,
-      "detail": null
+      "detail": 25
     },
     "ico_layers_16_32_48": {
       "pass": true,
@@ -102,7 +306,7 @@
     },
     "source_metrics_retained": {
       "pass": true,
-      "detail": null
+      "detail": 0.9959612031386225
     },
     "spelling_correction_recorded": {
       "pass": true,
@@ -110,161 +314,185 @@
         "required_reading": "WПРОЕКТЕ",
         "previous_reading": "WРОЕКТЕ",
         "added_glyph": "Cyrillic П before existing Р",
-        "method": "W and all original letters retain extracted curves; П uses the same measured stem/bar geometry; wordmark shifted +190 units",
+        "method": "W and all six original letters retain extracted curves and are shifted +190 units; a proper Cyrillic П is inserted at x=1027 before Р at x=1217. The earlier trial glyph that duplicated the Р contour is not used.",
         "coordinate_system": "2410 × 620 (was 2220 × 620)",
-        "files_updated": 35
+        "files_updated": 35,
+        "reading_order": "W · П · Р · О · Е · К · Т · Е",
+        "letter_x_positions_after_W": [
+          1027,
+          1217,
+          1403,
+          1645,
+          1828,
+          2027,
+          2230
+        ],
+        "rendered_hole_areas_after_W": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "logo_instances_updated": 128
       }
     },
     "no_sm_palette_mixed_into_w": {
       "pass": true,
       "detail": {}
     },
-    "rendered_word_has_7_letters_after_W": {
+    "archives_testzip_required": {
       "pass": true,
-      "detail": [
-        [
-          1045,
-          842,
-          1194,
-          1036
-        ],
-        [
-          1210,
-          842,
-          1359,
-          1036
-        ],
-        [
-          1372,
-          838,
-          1562,
-          1039
-        ],
-        [
-          1583,
-          842,
-          1721,
-          1037
-        ],
-        [
-          1743,
-          841,
-          1910,
-          1036
-        ],
-        [
-          1916,
-          841,
-          2074,
-          1036
-        ],
-        [
-          2093,
-          841,
-          2229,
-          1036
-        ]
-      ]
+      "detail": {
+        "w-proekt-brand-all.zip": {
+          "testzip": null,
+          "missing": [],
+          "entries": 146
+        },
+        "w-proekt-logos-vector.zip": {
+          "testzip": null,
+          "missing": [],
+          "entries": 21
+        },
+        "w-proekt-patterns-icons.zip": {
+          "testzip": null,
+          "missing": [],
+          "entries": 44
+        },
+        "w-proekt-print-production.zip": {
+          "testzip": null,
+          "missing": [],
+          "entries": 28
+        },
+        "w-proekt-social-web-brand.zip": {
+          "testzip": null,
+          "missing": [],
+          "entries": 59
+        }
+      }
     },
-    "first_glyph_is_P_without_bowl": {
+    "layout_audit_26_pass": {
       "pass": true,
-      "detail": [
-        0,
-        2900,
-        9024,
-        0,
-        0,
-        0,
-        0
-      ]
-    },
-    "second_glyph_is_R_with_bowl": {
-      "pass": true,
-      "detail": [
-        0,
-        2900,
-        9024,
-        0,
-        0,
-        0,
-        0
-      ]
-    },
-    "reading_order_left_to_right": {
-      "pass": true,
-      "detail": null
-    },
-    "targeted_layout_audit": {
-      "pass": true,
-      "detail": []
+      "detail": 26
     }
   },
   "errors": [],
   "inventory": {
     "svg": 54,
     "preview_png": 54,
+    "proper_P_logo_instances": 128,
+    "sheets_with_full_logo": 35,
     "social_png": 25,
     "ico": 1,
     "raster_manifest_entries": 26,
-    "physical_mm_svg": 20,
-    "spelling_corrected_svg": 35,
-    "rendered_letters_after_W": 7
+    "physical_mm_svg": 20
   },
   "reading_test": {
-    "letter_boxes": [
+    "required_reading": "WПРОЕКТЕ",
+    "components_after_W": [
       {
-        "x0": 1045,
-        "y0": 842,
-        "x1": 1194,
-        "y1": 1036
+        "bbox": [
+          1027,
+          269,
+          1196,
+          491
+        ],
+        "holes": 0,
+        "area": 26338
       },
       {
-        "x0": 1210,
-        "y0": 842,
-        "x1": 1359,
-        "y1": 1036
+        "bbox": [
+          1217,
+          269,
+          1386,
+          491
+        ],
+        "holes": 1,
+        "area": 23976
       },
       {
-        "x0": 1372,
-        "y0": 838,
-        "x1": 1562,
-        "y1": 1039
+        "bbox": [
+          1403,
+          264,
+          1620,
+          494
+        ],
+        "holes": 1,
+        "area": 28356
       },
       {
-        "x0": 1583,
-        "y0": 842,
-        "x1": 1721,
-        "y1": 1037
+        "bbox": [
+          1645,
+          269,
+          1802,
+          492
+        ],
+        "holes": 0,
+        "area": 25552
       },
       {
-        "x0": 1743,
-        "y0": 841,
-        "x1": 1910,
-        "y1": 1036
+        "bbox": [
+          1828,
+          268,
+          2019,
+          491
+        ],
+        "holes": 0,
+        "area": 25318
       },
       {
-        "x0": 1916,
-        "y0": 841,
-        "x1": 2074,
-        "y1": 1036
+        "bbox": [
+          2027,
+          268,
+          2207,
+          491
+        ],
+        "holes": 0,
+        "area": 17692
       },
       {
-        "x0": 2093,
-        "y0": 841,
-        "x1": 2229,
-        "y1": 1036
+        "bbox": [
+          2230,
+          268,
+          2385,
+          491
+        ],
+        "holes": 0,
+        "area": 25574
       }
     ],
-    "hole_areas": [
-      0,
-      2900,
-      9024,
-      0,
-      0,
-      0,
-      0
+    "W_components": [
+      {
+        "bbox": [
+          34,
+          147,
+          441,
+          592
+        ],
+        "holes": 0,
+        "area": 77613
+      },
+      {
+        "bbox": [
+          411,
+          174,
+          614,
+          592
+        ],
+        "holes": 0,
+        "area": 21357
+      }
     ],
-    "required_reading": "WПРОЕКТЕ"
+    "letter_gaps": [
+      20,
+      16,
+      24,
+      25,
+      7,
+      22
+    ]
   },
   "status": "PASS"
 }

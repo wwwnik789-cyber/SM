@@ -3,36 +3,36 @@
   "archives": {
     "w-proekt-brand-all.zip": {
       "testzip": "PASS",
-      "required_entries": 10,
-      "missing": [],
+      "svg_entries": 54,
+      "proper_P_logo_instances": 128,
       "entries": 146,
       "pass": true
     },
     "w-proekt-logos-vector.zip": {
       "testzip": "PASS",
-      "required_entries": 8,
-      "missing": [],
+      "svg_entries": 8,
+      "proper_P_logo_instances": 36,
       "entries": 21,
       "pass": true
     },
     "w-proekt-patterns-icons.zip": {
       "testzip": "PASS",
-      "required_entries": 5,
-      "missing": [],
+      "svg_entries": 18,
+      "proper_P_logo_instances": 28,
       "entries": 44,
       "pass": true
     },
     "w-proekt-print-production.zip": {
       "testzip": "PASS",
-      "required_entries": 8,
-      "missing": [],
+      "svg_entries": 13,
+      "proper_P_logo_instances": 48,
       "entries": 28,
       "pass": true
     },
     "w-proekt-social-web-brand.zip": {
       "testzip": "PASS",
-      "required_entries": 8,
-      "missing": [],
+      "svg_entries": 15,
+      "proper_P_logo_instances": 26,
       "entries": 59,
       "pass": true
     }
