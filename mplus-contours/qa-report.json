@@ -1,0 +1,68 @@
+{
+  "source": "layout.png",
+  "sourceSizePx": [
+    947,
+    553
+  ],
+  "outputNominalMm": [
+    854,
+    439
+  ],
+  "scaleNote": "Physical dimensions were not supplied. Nominal 1 source px = 1 mm; resize proportionally.",
+  "threshold": 246,
+  "traceScale": 0.5,
+  "objects": [
+    {
+      "id": "letter-M",
+      "sourceAreaPx": 6847,
+      "sourceBBox": [
+        18,
+        12,
+        228,
+        217
+      ],
+      "closedContours": 2,
+      "segments": [
+        45,
+        82
+      ]
+    },
+    {
+      "id": "symbol-plus",
+      "sourceAreaPx": 3279,
+      "sourceBBox": [
+        269,
+        33,
+        173,
+        171
+      ],
+      "closedContours": 4,
+      "segments": [
+        31,
+        48,
+        5,
+        3
+      ]
+    }
+  ],
+  "totalClosedContours": 6,
+  "rasterComparison": {
+    "referenceMaskPixels": 37451,
+    "vectorMaskPixels": 39751,
+    "intersectionOverUnion": 0.89713,
+    "meanSymmetricEdgeDistancePx": 0.5787,
+    "p95SymmetricEdgeDistancePx": 1.91,
+    "maxSymmetricEdgeDistancePx": 7.8015,
+    "status": "PASS"
+  },
+  "vectorValidation": {
+    "svgObjects": 2,
+    "closedContours": 6,
+    "fill": "none",
+    "liveText": false,
+    "pdfPages": 1,
+    "pdfBezierOperators": 210,
+    "pdfLineOperators": 10,
+    "status": "PASS"
+  }
+}
