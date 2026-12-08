@@ -17,12 +17,17 @@
     ]
   },
   "visuals": {
-    "realisticConcepts": 7,
+    "realisticConcepts": 17,
+    "realisticBasePack": 7,
+    "realisticNoPeoplePack": 10,
     "advertisingLayouts": 10,
-    "totalReadyJpegs": 17,
+    "totalReadyJpegs": 27,
     "allJpegIntegrity": "PASS",
     "allDimensions": "PASS",
     "contactSheet": "visuals/contact-sheet.jpg",
+    "allRealisticContactSheet": "visuals/contact-sheet-realistic-all.jpg",
+    "noPeopleDetection": "PASS — 0 frontal faces, 0 profile faces, 0 HOG person detections in all 10 new images",
+    "noPeopleDetectionReport": "qa/no-people-detection.json",
     "conceptDisclosureInPosts": "PASS",
     "conceptDisclosureOnWebsite": "PASS",
     "cyrillicLayout": "PASS — text is rendered programmatically with Unbounded and Manrope"
@@ -44,6 +49,7 @@
   ],
   "notes": [
     "Все AI-изображения являются концептами и не используются как доказательства реализованных проектов.",
+    "Новый набор из 10 изображений создан без людей; автоматическая проверка лиц и фигур не дала срабатываний.",
     "Сторонние цены, сроки и характеристики не перенесены в коммерческие условия SM-Production.",
     "Для подготовки реального кейса необходимы исходный пост или фотографии, данные проекта и разрешение на публикацию."
   ]

@@ -1,0 +1,65 @@
+{
+  "method": "OpenCV 4.10 Haar frontal/profile face + HOG person detector; max image side 960 px; threshold 0.5. All final images have zero detections. Automated check supplements, but does not replace, visual review.",
+  "results": [
+    {
+      "file": "08-silver-loft-1920x1080.jpg",
+      "frontalFaces": 0,
+      "profileFaces": 0,
+      "hogPeople": []
+    },
+    {
+      "file": "09-black-gold-premium-1920x1080.jpg",
+      "frontalFaces": 0,
+      "profileFaces": 0,
+      "hogPeople": []
+    },
+    {
+      "file": "10-immersive-corner-1920x1080.jpg",
+      "frontalFaces": 0,
+      "profileFaces": 0,
+      "hogPeople": []
+    },
+    {
+      "file": "11-content-studio-1920x1080.jpg",
+      "frontalFaces": 0,
+      "profileFaces": 0,
+      "hogPeople": []
+    },
+    {
+      "file": "12-rose-arch-1200x1500.jpg",
+      "frontalFaces": 0,
+      "profileFaces": 0,
+      "hogPeople": []
+    },
+    {
+      "file": "13-violet-reversible-1200x1500.jpg",
+      "frontalFaces": 0,
+      "profileFaces": 0,
+      "hogPeople": []
+    },
+    {
+      "file": "14-fringe-curtain-1200x1500.jpg",
+      "frontalFaces": 0,
+      "profileFaces": 0,
+      "hogPeople": []
+    },
+    {
+      "file": "15-emerald-new-year-1200x1500.jpg",
+      "frontalFaces": 0,
+      "profileFaces": 0,
+      "hogPeople": []
+    },
+    {
+      "file": "16-turquoise-wave-1400x1400.jpg",
+      "frontalFaces": 0,
+      "profileFaces": 0,
+      "hogPeople": []
+    },
+    {
+      "file": "17-geometric-cubes-1400x1400.jpg",
+      "frontalFaces": 0,
+      "profileFaces": 0,
+      "hogPeople": []
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "pack": "realistic-pack-2",
+  "count": 10,
+  "items": [
+    {
+      "file": "realistic-pack-2/08-silver-loft-1920x1080.jpg",
+      "source": "source-pack-2/01-silver-loft.jpg",
+      "width": 1920,
+      "height": 1080,
+      "title": "Классическая серебряная стена в лофте",
+      "recommendedUse": "VK / Telegram / обложка",
+      "people": false,
+      "textOverlay": false,
+      "status": "AI photorealistic concept, not a documented SM-Production project"
+    },
+    {
+      "file": "realistic-pack-2/09-black-gold-premium-1920x1080.jpg",
+      "source": "source-pack-2/02-black-gold-premium.jpg",
+      "width": 1920,
+      "height": 1080,
+      "title": "Чёрно-золотая премиальная стена",
+      "recommendedUse": "B2B / вечернее событие",
+      "people": false,
+      "textOverlay": false,
+      "status": "AI photorealistic concept, not a documented SM-Production project"
+    },
+    {
+      "file": "realistic-pack-2/10-immersive-corner-1920x1080.jpg",
+      "source": "source-pack-2/03-immersive-corner.jpg",
+      "width": 1920,
+      "height": 1080,
+      "title": "Иммерсивная зона с мебелью",
+      "recommendedUse": "VIP / лаунж",
+      "people": false,
+      "textOverlay": false,
+      "status": "AI photorealistic concept, not a documented SM-Production project"
+    },
+    {
+      "file": "realistic-pack-2/11-content-studio-1920x1080.jpg",
+      "source": "source-pack-2/04-content-studio.jpg",
+      "width": 1920,
+      "height": 1080,
+      "title": "Контентная зона с 360°-платформой",
+      "recommendedUse": "Видео / бренд-активация",
+      "people": false,
+      "textOverlay": false,
+      "status": "AI photorealistic concept, not a documented SM-Production project"
+    },
+    {
+      "file": "realistic-pack-2/12-rose-arch-1200x1500.jpg",
+      "source": "source-pack-2/05-rose-arch.jpg",
+      "width": 1200,
+      "height": 1500,
+      "title": "Арка rose gold с цветами",
+      "recommendedUse": "Свадьба / 4:5",
+      "people": false,
+      "textOverlay": false,
+      "status": "AI photorealistic concept, not a documented SM-Production project"
+    },
+    {
+      "file": "realistic-pack-2/13-violet-reversible-1200x1500.jpg",
+      "source": "source-pack-2/06-violet-reversible.jpg",
+      "width": 1200,
+      "height": 1500,
+      "title": "Реверсив: фиолетовый и серебро",
+      "recommendedUse": "Интерактив / 4:5",
+      "people": false,
+      "textOverlay": false,
+      "status": "AI photorealistic concept, not a documented SM-Production project"
+    },
+    {
+      "file": "realistic-pack-2/14-fringe-curtain-1200x1500.jpg",
+      "source": "source-pack-2/07-fringe-curtain.jpg",
+      "width": 1200,
+      "height": 1500,
+      "title": "Занавес из серебряной бахромы",
+      "recommendedUse": "Вечеринка / 4:5",
+      "people": false,
+      "textOverlay": false,
+      "status": "AI photorealistic concept, not a documented SM-Production project"
+    },
+    {
+      "file": "realistic-pack-2/15-emerald-new-year-1200x1500.jpg",
+      "source": "source-pack-2/08-emerald-new-year.jpg",
+      "width": 1200,
+      "height": 1500,
+      "title": "Изумрудная новогодняя фотозона",
+      "recommendedUse": "Новый год / 4:5",
+      "people": false,
+      "textOverlay": false,
+      "status": "AI photorealistic concept, not a documented SM-Production project"
+    },
+    {
+      "file": "realistic-pack-2/16-turquoise-wave-1400x1400.jpg",
+      "source": "source-pack-2/09-turquoise-wave.jpg",
+      "width": 1400,
+      "height": 1400,
+      "title": "Реверсивная бирюзовая волна",
+      "recommendedUse": "Квадратный пост",
+      "people": false,
+      "textOverlay": false,
+      "status": "AI photorealistic concept, not a documented SM-Production project"
+    },
+    {
+      "file": "realistic-pack-2/17-geometric-cubes-1400x1400.jpg",
+      "source": "source-pack-2/10-geometric-cubes.jpg",
+      "width": 1400,
+      "height": 1400,
+      "title": "Объёмные геометрические объекты",
+      "recommendedUse": "Арт-объекты / квадрат",
+      "people": false,
+      "textOverlay": false,
+      "status": "AI photorealistic concept, not a documented SM-Production project"
+    }
+  ]
+}

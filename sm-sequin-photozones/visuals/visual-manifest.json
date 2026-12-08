@@ -82,5 +82,11 @@
     "gold": "#F5C249",
     "purple": "#AD72FF",
     "white": "#F6F4EF"
+  },
+  "realisticPack2": {
+    "manifest": "visual-manifest-pack-2.json",
+    "count": 10,
+    "people": false,
+    "contactSheet": "contact-sheet-pack-2.jpg"
   }
 }
