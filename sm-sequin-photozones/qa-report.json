@@ -1,0 +1,50 @@
+{
+  "project": "SM-Production — фотозоны с пайетками",
+  "date": "2026-12-08",
+  "status": "PASS",
+  "content": {
+    "researchDocuments": 2,
+    "publishablePosts": 6,
+    "realCaseTemplates": 1,
+    "articleVariations": 8,
+    "articleFile": "blog/payetki-fotozony-8-variacij.md",
+    "articleRoute": "/blog/fotozony-s-payetkami-8-variacij",
+    "confirmedRealSequinCases": 0,
+    "limitations": [
+      "Публично подтверждённый недавний проект SM-Production с текстовым упоминанием пайеток не найден.",
+      "Названия реальных клиентов не приписаны к пайеткам без подтверждения.",
+      "Шаблон реального кейса не предназначен для публикации до заполнения подтверждёнными данными."
+    ]
+  },
+  "visuals": {
+    "realisticConcepts": 7,
+    "advertisingLayouts": 10,
+    "totalReadyJpegs": 17,
+    "allJpegIntegrity": "PASS",
+    "allDimensions": "PASS",
+    "contactSheet": "visuals/contact-sheet.jpg",
+    "conceptDisclosureInPosts": "PASS",
+    "conceptDisclosureOnWebsite": "PASS",
+    "cyrillicLayout": "PASS — text is rendered programmatically with Unbounded and Manrope"
+  },
+  "website": {
+    "build": "PASS",
+    "smokeRoutes": "PASS",
+    "newArticleRoute": "PASS — HTTP 200 and SSR smoke passed",
+    "coverImage": "PASS — HTTP 200 image/jpeg",
+    "inlineImage": "PASS — HTTP 200 image/jpeg",
+    "sitemap": "PASS — article URL added",
+    "buildWarning": "Vite reports a non-blocking >500 kB chunk warning."
+  },
+  "modifiedFiles": [
+    "src/data/blog.js",
+    "src/pages/BlogPost.jsx",
+    "scripts/smoke.mjs",
+    "public/sitemap.xml"
+  ],
+  "notes": [
+    "Все AI-изображения являются концептами и не используются как доказательства реализованных проектов.",
+    "Сторонние цены, сроки и характеристики не перенесены в коммерческие условия SM-Production.",
+    "Для подготовки реального кейса необходимы исходный пост или фотографии, данные проекта и разрешение на публикацию."
+  ]
+}

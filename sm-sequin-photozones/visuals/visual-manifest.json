@@ -1,0 +1,86 @@
+{
+  "status": "photorealistic concepts; not photos of completed projects",
+  "realistic": [
+    {
+      "file": "realistic/01-hero-wide-1920x1080.jpg",
+      "size": [
+        1920,
+        1080
+      ],
+      "source": "source/01-hero-wide.jpg",
+      "type": "photorealistic AI concept"
+    },
+    {
+      "file": "realistic/02-classic-gold-1200x1500.jpg",
+      "size": [
+        1200,
+        1500
+      ],
+      "source": "source/02-classic-gold.jpg",
+      "type": "photorealistic AI concept"
+    },
+    {
+      "file": "realistic/03-reversible-wave-1400x1400.jpg",
+      "size": [
+        1400,
+        1400
+      ],
+      "source": "source/03-reversible-wave.jpg",
+      "type": "photorealistic AI concept"
+    },
+    {
+      "file": "realistic/04-pixel-brand-1600x1200.jpg",
+      "size": [
+        1600,
+        1200
+      ],
+      "source": "source/04-pixel-brand.jpg",
+      "type": "photorealistic AI concept"
+    },
+    {
+      "file": "realistic/05-arch-rose-1200x1500.jpg",
+      "size": [
+        1200,
+        1500
+      ],
+      "source": "source/05-arch-rose.jpg",
+      "type": "photorealistic AI concept"
+    },
+    {
+      "file": "realistic/06-light-detail-1800x1200.jpg",
+      "size": [
+        1800,
+        1200
+      ],
+      "source": "source/06-light-detail.jpg",
+      "type": "photorealistic AI concept"
+    },
+    {
+      "file": "realistic/07-video-360-1400x1400.jpg",
+      "size": [
+        1400,
+        1400
+      ],
+      "source": "source/07-video-360.jpg",
+      "type": "photorealistic AI concept"
+    }
+  ],
+  "ads": [
+    "01-telegram-1600x900.jpg",
+    "02-vk-post-1080x1080.jpg",
+    "03-vk-story-1080x1920.jpg",
+    "04-pinterest-1000x1500.jpg",
+    "05-web-og-1200x630.jpg",
+    "06-card-01-classic-1080x1350.jpg",
+    "06-card-02-reversible-1080x1350.jpg",
+    "06-card-03-pixel-1080x1350.jpg",
+    "06-card-04-arch-1080x1350.jpg",
+    "06-card-05-light-1080x1350.jpg"
+  ],
+  "brand": {
+    "obsidian": "#09070F",
+    "gold": "#F5C249",
+    "purple": "#AD72FF",
+    "white": "#F6F4EF"
+  }
+}

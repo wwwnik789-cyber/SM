@@ -34,6 +34,12 @@ export default function BlogPost() {
             {p.content.map((b, i) => (
               <Reveal key={i}>
                 {b.h && <h2 className="display-h mb-3 text-2xl font-bold">{b.h}</h2>}
+                {b.img && (
+                  <figure>
+                    <img src={b.img} alt={b.alt || ""} loading="lazy" className="max-h-[560px] w-full rounded-3xl border border-line object-cover" />
+                    {b.caption && <figcaption className="mt-3 text-sm leading-relaxed text-mut">{b.caption}</figcaption>}
+                  </figure>
+                )}
                 {b.p && <p className="text-lg leading-relaxed text-ink/85">{b.p}</p>}
                 {b.list && (
                   <ul className="space-y-3">
