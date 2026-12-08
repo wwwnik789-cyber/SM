@@ -126,6 +126,18 @@
       "pass": true,
       "detail": 128
     },
+    "path_data_no_double_moveto": {
+      "pass": true,
+      "detail": []
+    },
+    "proper_logo_paths_start_with_single_M": {
+      "pass": true,
+      "detail": []
+    },
+    "master_02_full_wordmark_visible": {
+      "pass": true,
+      "detail": 1786
+    },
     "propagation_35_sheets": {
       "pass": true,
       "detail": [

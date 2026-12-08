@@ -1,32 +1,32 @@
 [
   {
     "file": "w-proekt-brand-all.zip",
-    "bytes": 6893280,
-    "sha256": "8846ea0f7f8da192f74cd3d3935c1f292228951bc674c503c4f667ff9cf3dc8d",
+    "bytes": 7239366,
+    "sha256": "5e7f14521fabad72c55a57d23eed7aa50c9765f690b2ce0c8f73f5eced6b5b7c",
     "entries": 146
   },
   {
     "file": "w-proekt-logos-vector.zip",
-    "bytes": 1584373,
-    "sha256": "f053d41cd6a093ffcabdf60865aebeecba5b8d2d4727c2d5da8299b95abacea9",
+    "bytes": 1643704,
+    "sha256": "27a28cb17f38ff05cdac137681b9f959f5eb07215857669537fca95c92247b18",
     "entries": 21
   },
   {
     "file": "w-proekt-patterns-icons.zip",
-    "bytes": 1366995,
-    "sha256": "c5dcc483ce517c4c79ed1654febcca847fcc74edae29cf7b4e32e027320f7823",
+    "bytes": 1395795,
+    "sha256": "b30c2a4338d915f19a0d3835e759527dee940ca030ecfa048be439a71d6627e8",
     "entries": 44
   },
   {
     "file": "w-proekt-print-production.zip",
-    "bytes": 1169911,
-    "sha256": "0f0937fdb37f51fae89eb0b62e225c54945bd94f582aee2756d7d96a4aa2b29c",
+    "bytes": 1282993,
+    "sha256": "2cd0caf71d97c6c73efc5ef72560d612183186cda7546844e0faadccd0a5b79c",
     "entries": 28
   },
   {
     "file": "w-proekt-social-web-brand.zip",
-    "bytes": 2877043,
-    "sha256": "e883ba231b931f5cc73b5e5634a8b5d231f9149cbdd470a4a0ac312f71752278",
+    "bytes": 3043661,
+    "sha256": "f0bca7911795167896ec83a5dd19ee956a451cf4b8bfd4627ec3374a01c5c815",
     "entries": 59
   }
 ]
