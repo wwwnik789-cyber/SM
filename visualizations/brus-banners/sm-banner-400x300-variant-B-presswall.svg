@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400mm" height="300mm">
+  <!-- Вариант B: Presswall Step-Repeat (файл 08). Шахматный паттерн логотипов + центральный hero-блок. Масштаб 1:10. -->
+  <defs>
+    <pattern id="step" width="50" height="50" patternUnits="userSpaceOnUse">
+      <text x="25" y="22" font-family="Unbounded, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" opacity="0.16" text-anchor="middle">SM</text>
+      <path d="M25 30 L32 34 L25 38 L18 34 Z" fill="none" stroke="#8940E5" stroke-opacity="0.25" stroke-width="0.5"/>
+    </pattern>
+  </defs>
+  <rect x="-5" y="-5" width="410" height="310" fill="#09070F"/>
+  <rect x="0" y="0" width="400" height="300" fill="url(#step)"/>
+  <rect x="0" y="0" width="400" height="3" fill="#DD9818"/>
+  <rect x="0" y="297" width="400" height="3" fill="#DD9818"/>
+
+  <!-- центральный hero-блок -->
+  <rect x="40" y="30" width="320" height="240" rx="8" fill="#09070F" stroke="#DD9818" stroke-width="1.5"/>
+  <rect x="40" y="30" width="320" height="240" rx="8" fill="none" stroke="#8940E5" stroke-opacity="0.4" stroke-width="0.5" transform="translate(4 4)"/>
+  <g>
+    <path d="M170 58 L200 41 L230 58 L200 75 Z" fill="#DD9818"/>
+    <path d="M170 58 L200 75 L200 92 L170 75 Z" fill="#F5C249"/>
+    <path d="M230 58 L200 75 L200 92 L230 75 Z" fill="#8940E5"/>
+    <text x="200" y="70" font-family="Unbounded, Arial, sans-serif" font-size="16" font-weight="800" fill="#09070F" text-anchor="middle">SM</text>
+  </g>
+  <text x="200" y="112" font-family="Unbounded, Arial, sans-serif" font-size="26" font-weight="800" fill="#FFFFFF" text-anchor="middle">ФОТОЗОНЫ · СЦЕНЫ</text>
+  <text x="200" y="134" font-family="Unbounded, Arial, sans-serif" font-size="26" font-weight="800" fill="#FFFFFF" text-anchor="middle">БРЕНД-ВОЛЛЫ</text>
+  <rect x="150" y="142" width="100" height="2" fill="#DD9818"/>
+  <text x="200" y="160" font-family="Manrope, Arial, sans-serif" font-size="11" fill="#F5F3EE" opacity="0.9" text-anchor="middle">Фотозоны · Оформление сцен · Пресс-воллы · Стенды</text>
+  <text x="200" y="176" font-family="Manrope, Arial, sans-serif" font-size="9" fill="#C99CFF" text-anchor="middle">Изготовление и монтаж за 24 часа</text>
+  <rect x="90" y="192" width="220" height="22" rx="11" fill="#DD9818"/>
+  <text x="200" y="207" font-family="Manrope, Arial, sans-serif" font-size="10" font-weight="800" fill="#09070F" text-anchor="middle">sm-production.ru · +7 495 799-00-19</text>
+  <text x="200" y="236" font-family="Manrope, Arial, sans-serif" font-size="8" fill="#C99CFF" text-anchor="middle">@sm_production · Москва · Санкт-Петербург</text>
+  <text x="200" y="12" font-family="Manrope, Arial, sans-serif" font-size="4" fill="#F5C249" text-anchor="middle">ВАРИАНТ B · PRESSWALL STEP-REPEAT (файл 08) · 400×300 · масштаб 1:10</text>
+</svg>

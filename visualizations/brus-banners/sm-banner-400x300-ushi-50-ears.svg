@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 300" width="100mm" height="300mm">
+  <!-- Уши 50x300. Brand-kit Vol1+Vol2: обсидиан, золото, фиолетовый, кубы 45°. Масштаб 1:10. -->
+  <defs>
+    <pattern id="cubes2" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M10 2 L18 6.5 L10 11 L2 6.5 Z" fill="none" stroke="#8940E5" stroke-opacity="0.20" stroke-width="0.4"/>
+      <path d="M2 6.5 L10 11 L10 18 L2 13.5 Z" fill="none" stroke="#DD9818" stroke-opacity="0.14" stroke-width="0.4"/>
+    </pattern>
+  </defs>
+
+  <!-- ЛЕВОЕ УХО -->
+  <rect x="0" y="0" width="50" height="300" fill="#09070F"/>
+  <rect x="0" y="0" width="50" height="300" fill="url(#cubes2)"/>
+  <rect x="0" y="0" width="3" height="300" fill="#8940E5"/>
+  <rect x="47" y="0" width="3" height="300" fill="#DD9818"/>
+  <text x="25" y="150" font-family="Unbounded, Arial, sans-serif" font-size="13" font-weight="700" fill="#F5C249" text-anchor="middle" transform="rotate(-90 25 150)" letter-spacing="2">ФОТОЗОНЫ — СЦЕНЫ — СТЕНДЫ</text>
+  <g>
+    <path d="M8 266 L25 256 L42 266 L25 276 Z" fill="#DD9818"/>
+    <path d="M8 266 L25 276 L25 286 L8 276 Z" fill="#F5C249"/>
+    <path d="M42 266 L25 276 L25 286 L42 276 Z" fill="#8940E5"/>
+  </g>
+  <text x="25" y="296" font-family="Manrope, Arial, sans-serif" font-size="5" fill="#C99CFF" text-anchor="middle">ЛЕВОЕ УХО 50×300</text>
+
+  <!-- ПРАВОЕ УХО -->
+  <rect x="50" y="0" width="50" height="300" fill="#09070F"/>
+  <rect x="50" y="0" width="50" height="300" fill="url(#cubes2)"/>
+  <rect x="50" y="0" width="3" height="300" fill="#DD9818"/>
+  <rect x="97" y="0" width="3" height="300" fill="#8940E5"/>
+  <text x="75" y="150" font-family="Unbounded, Arial, sans-serif" font-size="11" font-weight="700" fill="#F5C249" text-anchor="middle" transform="rotate(-90 75 150)" letter-spacing="1.5">SM-PRODUCTION.RU · +7 495 799-00-19</text>
+  <rect x="60" y="252" width="30" height="30" rx="3" fill="#F5F3EE"/>
+  <rect x="64" y="256" width="8" height="8" fill="#09070F"/>
+  <rect x="78" y="256" width="8" height="8" fill="#09070F"/>
+  <rect x="64" y="270" width="8" height="8" fill="#09070F"/>
+  <rect x="74" y="266" width="4" height="4" fill="#8940E5"/>
+  <rect x="80" y="270" width="6" height="6" fill="#DD9818"/>
+  <text x="75" y="296" font-family="Manrope, Arial, sans-serif" font-size="5" fill="#C99CFF" text-anchor="middle">ПРАВОЕ УХО 50×300 · QR</text>
+
+  <text x="50" y="12" font-family="Manrope, Arial, sans-serif" font-size="4" fill="#F5C249" text-anchor="middle">уши 50×300 см · масштаб 1:10 · сгиб по пунктиру</text>
+  <line x1="50" y1="0" x2="50" y2="300" stroke="#F5C249" stroke-dasharray="4 4" stroke-width="0.5"/>
+</svg>

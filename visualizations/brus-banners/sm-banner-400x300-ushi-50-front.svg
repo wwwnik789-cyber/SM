@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400mm" height="300mm">
+  <!-- SM Production — брус-баннер 400x300, лицевая часть. Brand-kit Vol1+Vol2: обсидиан+золото+фиолетовый, кубы 45°, сетка 1:3. Масштаб 1:10. -->
+  <defs>
+    <pattern id="cubes" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M10 2 L18 6.5 L10 11 L2 6.5 Z" fill="none" stroke="#8940E5" stroke-opacity="0.18" stroke-width="0.4"/>
+      <path d="M2 6.5 L10 11 L10 18 L2 13.5 Z" fill="none" stroke="#DD9818" stroke-opacity="0.12" stroke-width="0.4"/>
+      <path d="M18 6.5 L10 11 L10 18 L18 13.5 Z" fill="none" stroke="#8940E5" stroke-opacity="0.10" stroke-width="0.4"/>
+    </pattern>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#09070F"/>
+      <stop offset="1" stop-color="#120E1D"/>
+    </linearGradient>
+    <linearGradient id="goldline" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#DD9818"/>
+      <stop offset="1" stop-color="#8940E5"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="-5" y="-5" width="410" height="310" fill="url(#bg)"/>
+  <rect x="0" y="0" width="400" height="300" fill="url(#cubes)"/>
+  <!-- диагональ 45° -->
+  <path d="M0 300 L400 0" stroke="#8940E5" stroke-opacity="0.10" stroke-width="0.6"/>
+  <!-- водяной двойной куб -->
+  <g opacity="0.07" stroke="#F5C249" fill="none" stroke-width="1.2">
+    <path d="M300 190 L340 167 L380 190 L340 213 Z"/>
+    <path d="M300 190 L340 213 L340 250 L300 227 Z"/>
+    <path d="M380 190 L340 213 L340 250 L380 227 Z"/>
+  </g>
+  <rect x="0" y="0" width="400" height="3" fill="url(#goldline)"/>
+  <rect x="0" y="297" width="400" height="3" fill="url(#goldline)"/>
+
+  <!-- ===== ШАПКА: логотип 02 (белый контурный) + золото ===== -->
+  <g>
+    <!-- двойной куб 45° -->
+    <path d="M20 28 L41 16 L62 28 L41 40 Z" fill="#DD9818"/>
+    <path d="M20 28 L41 40 L41 54 L20 42 Z" fill="#F5C249"/>
+    <path d="M62 28 L41 40 L41 54 L62 42 Z" fill="#8940E5"/>
+    <text x="41" y="38" font-family="Unbounded, Arial, sans-serif" font-size="15" font-weight="800" fill="#09070F" text-anchor="middle">SM</text>
+  </g>
+  <text x="72" y="36" font-family="Unbounded, Arial, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF" letter-spacing="0.5">PRODUCTION</text>
+  <text x="72" y="50" font-family="Manrope, Arial, sans-serif" font-size="7.5" font-weight="600" fill="#C99CFF" letter-spacing="1.2">ОФОРМЛЕНИЕ МЕРОПРИЯТИЙ · РЕКЛАМНЫЕ КОНСТРУКЦИИ</text>
+  <rect x="300" y="16" width="80" height="38" rx="19" fill="none" stroke="#F5C249" stroke-width="1.2"/>
+  <circle cx="316" cy="35" r="4" fill="#F5C249"/>
+  <text x="326" y="39" font-family="Unbounded, Arial, sans-serif" font-size="11" font-weight="700" fill="#F5C249">24 ЧАСА</text>
+
+  <!-- ===== ЗАГОЛОВОК ===== -->
+  <text x="200" y="118" font-family="Unbounded, Arial, sans-serif" font-size="30" font-weight="800" fill="#FFFFFF" text-anchor="middle">ФОТОЗОНЫ <tspan fill="#DD9818">·</tspan> СЦЕНЫ <tspan fill="#DD9818">·</tspan> БРЕНД-ВОЛЛЫ</text>
+  <rect x="120" y="126" width="160" height="2.5" fill="url(#goldline)"/>
+  <text x="200" y="148" font-family="Manrope, Arial, sans-serif" font-size="13" font-weight="500" fill="#F5F3EE" opacity="0.9" text-anchor="middle">Изготовление и монтаж за 24 часа в Москве и Санкт-Петербурге</text>
+
+  <!-- ===== КАРТОЧКИ УСЛУГ (иконки 45° по файлу 15) ===== -->
+  <g>
+    <rect x="20" y="168" width="86" height="72" rx="6" fill="#231F20" stroke="#8940E5" stroke-opacity="0.35"/>
+    <rect x="20" y="168" width="86" height="4" fill="#DD9818"/>
+    <path d="M34 186 L44 180 L54 186 L44 192 Z" fill="none" stroke="#AD72FF" stroke-width="1.2"/>
+    <path d="M34 186 L44 192 L44 198 L34 192 Z" fill="none" stroke="#F5C249" stroke-width="1.2"/>
+    <text x="30" y="214" font-family="Unbounded, Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">ФОТОЗОНЫ</text>
+    <text x="30" y="226" font-family="Manrope, Arial, sans-serif" font-size="7" fill="#C99CFF">Имиджевые и бренд-зоны</text>
+    <text x="30" y="235" font-family="Manrope, Arial, sans-serif" font-size="7" fill="#C99CFF">под ключ</text>
+  </g>
+  <g>
+    <rect x="114" y="168" width="86" height="72" rx="6" fill="#231F20" stroke="#8940E5" stroke-opacity="0.35"/>
+    <rect x="114" y="168" width="86" height="4" fill="#DD9818"/>
+    <path d="M128 186 L138 180 L148 186 L138 192 Z" fill="none" stroke="#AD72FF" stroke-width="1.2"/>
+    <path d="M128 186 L138 192 L138 198 L128 192 Z" fill="none" stroke="#F5C249" stroke-width="1.2"/>
+    <text x="124" y="214" font-family="Unbounded, Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">СЦЕНЫ</text>
+    <text x="124" y="226" font-family="Manrope, Arial, sans-serif" font-size="7" fill="#C99CFF">Задники, каше, раус,</text>
+    <text x="124" y="235" font-family="Manrope, Arial, sans-serif" font-size="7" fill="#C99CFF">свет и объёмные логотипы</text>
+  </g>
+  <g>
+    <rect x="208" y="168" width="86" height="72" rx="6" fill="#231F20" stroke="#8940E5" stroke-opacity="0.35"/>
+    <rect x="208" y="168" width="86" height="4" fill="#DD9818"/>
+    <path d="M222 186 L232 180 L242 186 L232 192 Z" fill="none" stroke="#AD72FF" stroke-width="1.2"/>
+    <path d="M222 186 L232 192 L232 198 L222 192 Z" fill="none" stroke="#F5C249" stroke-width="1.2"/>
+    <text x="218" y="214" font-family="Unbounded, Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">ПРЕСС-ВОЛЛЫ</text>
+    <text x="218" y="226" font-family="Manrope, Arial, sans-serif" font-size="7" fill="#C99CFF">На брусе, ткань,</text>
+    <text x="218" y="235" font-family="Manrope, Arial, sans-serif" font-size="7" fill="#C99CFF">угловые, с подсветкой</text>
+  </g>
+  <g>
+    <rect x="302" y="168" width="78" height="72" rx="6" fill="#231F20" stroke="#8940E5" stroke-opacity="0.35"/>
+    <rect x="302" y="168" width="78" height="4" fill="#DD9818"/>
+    <path d="M316 186 L326 180 L336 186 L326 192 Z" fill="none" stroke="#AD72FF" stroke-width="1.2"/>
+    <path d="M316 186 L326 192 L326 198 L316 192 Z" fill="none" stroke="#F5C249" stroke-width="1.2"/>
+    <text x="312" y="214" font-family="Unbounded, Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">СТЕНДЫ</text>
+    <text x="312" y="226" font-family="Manrope, Arial, sans-serif" font-size="7" fill="#C99CFF">Выставочные</text>
+    <text x="312" y="235" font-family="Manrope, Arial, sans-serif" font-size="7" fill="#C99CFF">и мобильные</text>
+  </g>
+
+  <text x="200" y="258" font-family="Manrope, Arial, sans-serif" font-size="8" font-weight="600" fill="#C99CFF" text-anchor="middle" letter-spacing="1">ЗАСТРОЙКА МЕРОПРИЯТИЙ · КАШЕ ДЛЯ ЭКРАНА · POS-ПРОДУКЦИЯ</text>
+
+  <!-- ===== КОНТАКТЫ: золотая полоса ===== -->
+  <rect x="20" y="268" width="360" height="22" rx="11" fill="#DD9818"/>
+  <text x="200" y="283" font-family="Manrope, Arial, sans-serif" font-size="10" font-weight="800" fill="#09070F" text-anchor="middle">sm-production.ru    ·    +7 495 799-00-19    ·    @sm_production</text>
+
+  <g font-family="Manrope, Arial, sans-serif" font-size="4" fill="#F5C249">
+    <text x="4" y="10">400×300 см · лицевая часть · масштаб 1:10 · вылет 5 см · brand-kit Vol1+Vol2</text>
+    <rect x="15" y="5" width="370" height="290" fill="none" stroke="#F5C249" stroke-dasharray="3 3" stroke-width="0.4" opacity="0.6"/>
+    <text x="15" y="295">безопасная зона 15 см (аналог #guides-safe-zone)</text>
+  </g>
+</svg>
