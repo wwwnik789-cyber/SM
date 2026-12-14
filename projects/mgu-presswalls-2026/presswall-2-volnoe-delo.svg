@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -2 404 304" width="404mm" height="304mm">
+  <!-- SM Production — пресс-волл 2 «Вольное дело» + ИТМФ 400×300 см, брус-каркас скрыт, торец 50 см. Масштаб 1:10. -->
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F7FAF5"/>
+      <stop offset="0.6" stop-color="#EDF4EA"/>
+      <stop offset="1" stop-color="#E2EFE2"/>
+    </linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6FCB86"/>
+      <stop offset="1" stop-color="#2E8B57"/>
+    </linearGradient>
+    <pattern id="grid2" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M0 20 L0 0 L20 0" fill="none" stroke="#2E8B57" stroke-opacity="0.06" stroke-width="0.4"/>
+    </pattern>
+    <clipPath id="fp2"><rect x="0" y="0" width="400" height="300"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#fp2)">
+    <rect x="0" y="0" width="400" height="300" fill="url(#bg2)"/>
+    <rect x="0" y="0" width="400" height="300" fill="url(#grid2)"/>
+    <rect x="0" y="0" width="400" height="2.2" fill="url(#green)"/>
+    <!-- мягкое пятно -->
+    <ellipse cx="200" cy="150" rx="190" ry="130" fill="#FFFFFF" fill-opacity="0.55"/>
+
+    <!-- повторяющиеся логотипы-заглушки (чередование по полю) -->
+    <!-- строка 1: Вольное дело (крупно, по центру сверху) -->
+    <g transform="translate(200 70)" text-anchor="middle">
+      <text x="0" y="0" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="30" font-weight="700" fill="#2E8B57">Вольное дело</text>
+      <!-- купола-штрих -->
+      <path d="M -62 -14 L -62 -22 M -50 -16 L -50 -26 M -38 -14 L -38 -22 M 38 -14 L 38 -22 M 50 -16 L 50 -26 M 62 -14 L 62 -22" stroke="#6FCB86" stroke-width="1.4" stroke-linecap="round"/>
+      <text x="0" y="13" font-family="Manrope, Arial, sans-serif" font-size="6.2" letter-spacing="2.2" fill="#2E8B57" fill-opacity="0.85">ФОНД ОЛЕГА ДЕРИПАСКИ</text>
+    </g>
+
+    <!-- Надпись -->
+    <text x="200" y="136" text-anchor="middle" font-family="Unbounded, Manrope, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#14382A">Мы инвестируем в людей и знания —</text>
+    <text x="200" y="153" text-anchor="middle" font-family="Unbounded, Manrope, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#14382A">они изменят будущее и сформируют новые ценности</text>
+
+    <!-- Полоса-разделитель -->
+    <line x1="70" y1="168" x2="330" y2="168" stroke="#2E8B57" stroke-opacity="0.35" stroke-width="0.5"/>
+
+    <!-- Сетка логотипов: Базис, ИТМФ, Вольное дело, повтор -->
+    <!-- строка А -->
+    <g transform="translate(80 200)" text-anchor="middle">
+      <text x="0" y="0" font-family="Manrope, Arial, sans-serif" font-size="20" font-weight="300" letter-spacing="1.6" fill="#125373">Б<tspan fill="#F08A24">▲</tspan>ЗИС</text>
+      <text x="0" y="11" font-family="Manrope, Arial, sans-serif" font-size="3.8" letter-spacing="1" fill="#125373" fill-opacity="0.7">ФОНД ТЕОРЕТИЧЕСКОЙ ФИЗИКИ И МАТЕМАТИКИ</text>
+    </g>
+    <g transform="translate(200 200)" text-anchor="middle">
+      <path d="M -14 8 L -14 0 L -9 0 L -9 -4 L -5 -4 L -5 0 L 0 -14 L 5 0 L 5 -4 L 9 -4 L 9 0 L 14 0 L 14 8 Z" fill="none" stroke="#4F7880" stroke-width="0.8" stroke-linejoin="round"/>
+      <text x="0" y="1" font-family="'Times New Roman', serif" font-size="10" font-weight="700" letter-spacing="0.8" fill="#365F67">ИТМФ</text>
+      <text x="0" y="18" font-family="Manrope, Arial, sans-serif" font-size="4" letter-spacing="1" fill="#4F7880">МГУ</text>
+    </g>
+    <g transform="translate(320 200)" text-anchor="middle">
+      <text x="0" y="0" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="17" font-weight="700" fill="#2E8B57">Вольное дело</text>
+      <text x="0" y="11" font-family="Manrope, Arial, sans-serif" font-size="3.6" letter-spacing="1.8" fill="#2E8B57" fill-opacity="0.8">ФОНД ОЛЕГА ДЕРИПАСКИ</text>
+    </g>
+
+    <!-- строка Б (повтор, меньше) -->
+    <g transform="translate(80 250)" text-anchor="middle" opacity="0.75">
+      <text x="0" y="0" font-family="'Times New Roman', serif" font-size="9" font-weight="700" letter-spacing="0.8" fill="#4F7880">ИТМФ МГУ</text>
+    </g>
+    <g transform="translate(200 250)" text-anchor="middle" opacity="0.85">
+      <text x="0" y="0" font-family="Manrope, Arial, sans-serif" font-size="15" font-weight="300" letter-spacing="1.4" fill="#125373">Б<tspan fill="#F08A24">▲</tspan>ЗИС</text>
+    </g>
+    <g transform="translate(320 250)" text-anchor="middle" opacity="0.75">
+      <text x="0" y="0" font-family="'Times New Roman', serif" font-size="9" font-weight="700" letter-spacing="0.8" fill="#4F7880">ИТМФ МГУ</text>
+    </g>
+
+    <!-- Нижняя строка: физфак МГУ -->
+    <rect x="0" y="276" width="400" height="24" fill="#2E8B57" fill-opacity="0.08"/>
+    <text x="200" y="291" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="4.6" letter-spacing="1.6" fill="#14382A" fill-opacity="0.72">ФИЗИЧЕСКИЙ ФАКУЛЬТЕТ МГУ · 10 ЛЕТ ПОДДЕРЖКИ НАУКИ</text>
+  </g>
+
+  <!-- Направляющие (не печатать) -->
+  <g fill="none" stroke="#FF00AA" stroke-opacity="0.45" stroke-width="0.3" stroke-dasharray="3 2">
+    <rect x="0" y="0" width="400" height="300"/>
+    <line x1="15" y1="0" x2="15" y2="300"/><line x1="385" y1="0" x2="385" y2="300"/>
+    <line x1="0" y1="15" x2="400" y2="15"/><line x1="0" y1="285" x2="400" y2="285"/>
+  </g>
+</svg>
