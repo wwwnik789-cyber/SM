@@ -44,7 +44,7 @@ def write_svg(name, bg, colors, img_files, opacity=1.0, base_w=48, cell_w=104, c
     # размеры логотипов на баннере (см: масштаб 1:10 → 1 ед = 1 см)
     bh = base_w * BH / BW           # Базис высота
     v_width = base_w * 0.95         # Вольное дело ширина
-    i_width = base_w * 0.72         # ИТМФ ширина
+    i_width = base_w * 0.95         # ИТМФ ширина
     vh_s = v_width * vh / vw
     ih_s = i_width * ih / iw
 
