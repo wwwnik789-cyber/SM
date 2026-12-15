@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 595.276 841.89">
+<title>Чек-лист подготовки к монтажу</title>
+<desc>Текст сохранён текстом; шрифт Arial не внедрён. Откройте в Illustrator и при необходимости замените шрифт.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<text x="29" y="33.89" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#162737" xml:space="preserve">ЧЕК-ЛИСТ ПОДГОТОВКИ К МОНТАЖУ</text>
+<text x="480" y="33.89" font-family="Arial, sans-serif" font-size="7" font-weight="bold" fill="#536573" xml:space="preserve">SM PRODUCTION</text>
+<line x1="29" y1="41.89" x2="566" y2="41.89" stroke="#173d55" stroke-width="0.5" />
+<text x="29" y="58.89" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#162737" xml:space="preserve">Клиент</text>
+<line x1="70" y1="60.89" x2="284" y2="60.89" stroke="#536573" stroke-width="0.5" />
+<text x="301" y="58.89" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#162737" xml:space="preserve">Площадка / адрес</text>
+<line x1="390" y1="60.89" x2="566" y2="60.89" stroke="#536573" stroke-width="0.5" />
+<text x="29" y="76.89" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#162737" xml:space="preserve">Дата начала монтажа</text>
+<line x1="145" y1="78.89" x2="284" y2="78.89" stroke="#536573" stroke-width="0.5" />
+<text x="301" y="76.89" font-family="Arial, sans-serif" font-size="7" font-weight="bold" fill="#162737" xml:space="preserve">Окончание: дата и время (дедлайн)</text>
+<line x1="458" y1="78.89" x2="566" y2="78.89" stroke="#536573" stroke-width="0.5" />
+<text x="29" y="94.89" font-family="Arial, sans-serif" font-size="7" font-weight="bold" fill="#162737" xml:space="preserve">Ответственный за монтаж / телефон</text>
+<line x1="188" y1="96.89" x2="284" y2="96.89" stroke="#536573" stroke-width="0.5" />
+<text x="301" y="94.89" font-family="Arial, sans-serif" font-size="7" font-weight="bold" fill="#162737" xml:space="preserve">Контакт на площадке / телефон</text>
+<line x1="445" y1="96.89" x2="566" y2="96.89" stroke="#536573" stroke-width="0.5" />
+<text x="29" y="112.89" font-family="Arial, sans-serif" font-size="7" font-weight="bold" fill="#162737" xml:space="preserve">Дата и время погрузки со склада</text>
+<line x1="180" y1="114.89" x2="284" y2="114.89" stroke="#536573" stroke-width="0.5" />
+<text x="29" y="130.89" font-family="Arial, sans-serif" font-size="7" font-weight="normal" fill="#536573" xml:space="preserve">Отметьте подготовленные позиции. Ненужное зачеркните; укажите количество и расположение.</text>
+<rect x="29" y="139.89" width="537" height="17" fill="#e5edf1"/><rect x="29" y="139.89" width="4" height="17" fill="#173d55"/>
+<text x="38" y="152.89" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#162737" xml:space="preserve">1. РЕКЛАМНЫЕ КОНСТРУКЦИИ И ИХ РАСПОЛОЖЕНИЕ</text>
+<text x="33" y="170.89" font-family="Arial, sans-serif" font-size="7" font-weight="bold" fill="#536573" xml:space="preserve">Конструкция</text>
+<text x="195" y="170.89" font-family="Arial, sans-serif" font-size="7" font-weight="bold" fill="#536573" xml:space="preserve">Расположение на площадке</text>
+<text x="409" y="170.89" font-family="Arial, sans-serif" font-size="7" font-weight="bold" fill="#536573" xml:space="preserve">Кол-во</text>
+<text x="485" y="170.89" font-family="Arial, sans-serif" font-size="7" font-weight="bold" fill="#536573" xml:space="preserve">Отметка</text>
+<line x1="33" y1="189.89" x2="182" y2="189.89" stroke="#536573" stroke-width="0.5" stroke-dasharray="1 2"/>
+<line x1="193" y1="189.89" x2="402" y2="189.89" stroke="#b9c5cb" stroke-width="0.5" />
+<line x1="410" y1="189.89" x2="439" y2="189.89" stroke="#b9c5cb" stroke-width="0.5" />
+<rect x="499" y="181.89" width="8" height="8" fill="none" stroke="#173d55" stroke-width="0.65"/>
+<line x1="29" y1="193.89" x2="566" y2="193.89" stroke="#b9c5cb" stroke-width="0.5" />
+<line x1="33" y1="209.89" x2="182" y2="209.89" stroke="#536573" stroke-width="0.5" stroke-dasharray="1 2"/>
+<line x1="193" y1="209.89" x2="402" y2="209.89" stroke="#b9c5cb" stroke-width="0.5" />
+<line x1="410" y1="209.89" x2="439" y2="209.89" stroke="#b9c5cb" stroke-width="0.5" />
+<rect x="499" y="201.89" width="8" height="8" fill="none" stroke="#173d55" stroke-width="0.65"/>
+<line x1="29" y1="213.89" x2="566" y2="213.89" stroke="#b9c5cb" stroke-width="0.5" />
+<line x1="33" y1="229.89" x2="182" y2="229.89" stroke="#536573" stroke-width="0.5" stroke-dasharray="1 2"/>
+<line x1="193" y1="229.89" x2="402" y2="229.89" stroke="#b9c5cb" stroke-width="0.5" />
+<line x1="410" y1="229.89" x2="439" y2="229.89" stroke="#b9c5cb" stroke-width="0.5" />
+<rect x="499" y="221.89" width="8" height="8" fill="none" stroke="#173d55" stroke-width="0.65"/>
+<line x1="29" y1="233.89" x2="566" y2="233.89" stroke="#b9c5cb" stroke-width="0.5" />
+<line x1="33" y1="249.89" x2="182" y2="249.89" stroke="#536573" stroke-width="0.5" stroke-dasharray="1 2"/>
+<line x1="193" y1="249.89" x2="402" y2="249.89" stroke="#b9c5cb" stroke-width="0.5" />
+<line x1="410" y1="249.89" x2="439" y2="249.89" stroke="#b9c5cb" stroke-width="0.5" />
+<rect x="499" y="241.89" width="8" height="8" fill="none" stroke="#173d55" stroke-width="0.65"/>
+<line x1="29" y1="253.89" x2="566" y2="253.89" stroke="#b9c5cb" stroke-width="0.5" />
+<line x1="33" y1="269.89" x2="182" y2="269.89" stroke="#536573" stroke-width="0.5" stroke-dasharray="1 2"/>
+<line x1="193" y1="269.89" x2="402" y2="269.89" stroke="#b9c5cb" stroke-width="0.5" />
+<line x1="410" y1="269.89" x2="439" y2="269.89" stroke="#b9c5cb" stroke-width="0.5" />
+<rect x="499" y="261.89" width="8" height="8" fill="none" stroke="#173d55" stroke-width="0.65"/>
+<line x1="29" y1="273.89" x2="566" y2="273.89" stroke="#b9c5cb" stroke-width="0.5" />
+<line x1="33" y1="289.89" x2="182" y2="289.89" stroke="#536573" stroke-width="0.5" stroke-dasharray="1 2"/>
+<line x1="193" y1="289.89" x2="402" y2="289.89" stroke="#b9c5cb" stroke-width="0.5" />
+<line x1="410" y1="289.89" x2="439" y2="289.89" stroke="#b9c5cb" stroke-width="0.5" />
+<rect x="499" y="281.89" width="8" height="8" fill="none" stroke="#173d55" stroke-width="0.65"/>
+<line x1="29" y1="293.89" x2="566" y2="293.89" stroke="#b9c5cb" stroke-width="0.5" />
+<rect x="29" y="303.89" width="261" height="17" fill="#e5edf1"/><rect x="29" y="303.89" width="4" height="17" fill="#173d55"/>
+<text x="38" y="316.89" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#162737" xml:space="preserve">2. ИНСТРУМЕНТЫ</text>
+<rect x="306" y="303.89" width="260" height="17" fill="#e5edf1"/><rect x="306" y="303.89" width="4" height="17" fill="#173d55"/>
+<text x="315" y="316.89" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#162737" xml:space="preserve">3. РАСХОДНИКИ И КРЕПЁЖ</text>
+<text x="33" y="334.89" font-family="Arial, sans-serif" font-size="7" font-weight="bold" fill="#536573" xml:space="preserve">Позиция</text>
+<text x="231" y="334.89" font-family="Arial, sans-serif" font-size="7" font-weight="bold" fill="#536573" xml:space="preserve">Отметка</text>
+<text x="33" y="352.89" font-family="Arial, sans-serif" font-size="8" font-weight="normal" fill="#162737" xml:space="preserve">Шуруповёрт / аккумуляторы</text>
+<rect x="247" y="346.89" width="8" height="8" fill="none" stroke="#173d55" stroke-width="0.65"/>
+<line x1="29" y1="358.89" x2="289" y2="358.89" stroke="#b9c5cb" stroke-width="0.5" />
+<text x="33" y="373.89" font-family="Arial, sans-serif" font-size="8" font-weight="normal" fill="#162737" xml:space="preserve">Зарядное устройство</text>
+<rect x="247" y="367.89" width="8" height="8" fill="none" stroke="#173d55" stroke-width="0.65"/>
+<line x1="29" y1="379.89" x2="289" y2="379.89" stroke="#b9c5cb" stroke-width="0.5" />
+<text x="33" y="394.89" font-family="Arial, sans-serif" font-size="8" font-weight="normal" fill="#162737" xml:space="preserve">Биты / свёрла</text>
+<rect x="247" y="388.89" width="8" height="8" fill="none" stroke="#173d55" stroke-width="0.65"/>
+<line x1="29" y1="400.89" x2="289" y2="400.89" stroke="#b9c5cb" stroke-width="0.5" />
+<text x="33" y="415.89" font-family="Arial, sans-serif" font-size="8" font-weight="normal" fill="#162737" xml:space="preserve">Рулетка</text>
+<rect x="247" y="409.89" width="8" height="8" fill="none" stroke="#173d55" stroke-width="0.65"/>
+<line x1="29" y1="421.89" x2="289" y2="421.89" stroke="#b9c5cb" stroke-width="0.5" />
+<text x="33" y="436.89" font-family="Arial, sans-serif" font-size="8" font-weight="normal" fill="#162737" xml:space="preserve">Уровень</text>
+<rect x="247" y="430.89" width="8" height="8" fill="none" stroke="#173d55" stroke-width="0.65"/>
+<line x1="29" y1="442.89" x2="289" y2="442.89" stroke="#b9c5cb" stroke-width="0.5" />
+<text x="33" y="457.89" font-family="Arial, sans-serif" font-size="8" font-weight="normal" fill="#162737" xml:space="preserve">Нож / ножницы</text>
+<rect x="247" y="451.89" width="8" height="8" fill="none" stroke="#173d55" stroke-width="0.65"/>
+<line x1="29" y1="463.89" x2="289" y2="463.89" stroke="#b9c5cb" stroke-width="0.5" />
+<text x="33" y="478.89" font-family="Arial, sans-serif" font-size="8" font-weight="normal" fill="#162737" xml:space="preserve">Удлинитель</text>
+<rect x="247" y="472.89" width="8" height="8" fill="none" stroke="#173d55" stroke-width="0.65"/>
+<line x1="29" y1="484.89" x2="289" y2="484.89" stroke="#b9c5cb" stroke-width="0.5" />
+<text x="33" y="499.89" font-family="Arial, sans-serif" font-size="8" font-weight="normal" fill="#162737" xml:space="preserve">Лестница / стремянка</text>
+<rect x="247" y="493.89" width="8" height="8" fill="none" stroke="#173d55" stroke-width="0.65"/>
+<line x1="29" y1="505.89" x2="289" y2="505.89" stroke="#b9c5cb" stroke-width="0.5" />
+<text x="33" y="520.89" font-family="Arial, sans-serif" font-size="8" font-weight="normal" fill="#162737" xml:space="preserve">Другое</text>
+<rect x="247" y="514.89" width="8" height="8" fill="none" stroke="#173d55" stroke-width="0.65"/>
+<line x1="29" y1="526.89" x2="289" y2="526.89" stroke="#b9c5cb" stroke-width="0.5" />
+<text x="310" y="334.89" font-family="Arial, sans-serif" font-size="7" font-weight="bold" fill="#536573" xml:space="preserve">Позиция</text>
+<text x="508" y="334.89" font-family="Arial, sans-serif" font-size="7" font-weight="bold" fill="#536573" xml:space="preserve">Отметка</text>
+<text x="310" y="352.89" font-family="Arial, sans-serif" font-size="8" font-weight="normal" fill="#162737" xml:space="preserve">Саморезы / дюбели</text>
+<rect x="524" y="346.89" width="8" height="8" fill="none" stroke="#173d55" stroke-width="0.65"/>
+<line x1="306" y1="358.89" x2="566" y2="358.89" stroke="#b9c5cb" stroke-width="0.5" />
+<text x="310" y="373.89" font-family="Arial, sans-serif" font-size="8" font-weight="normal" fill="#162737" xml:space="preserve">Стяжки</text>
+<rect x="524" y="367.89" width="8" height="8" fill="none" stroke="#173d55" stroke-width="0.65"/>
+<line x1="306" y1="379.89" x2="566" y2="379.89" stroke="#b9c5cb" stroke-width="0.5" />
+<text x="310" y="394.89" font-family="Arial, sans-serif" font-size="8" font-weight="normal" fill="#162737" xml:space="preserve">Скотч</text>
+<rect x="524" y="388.89" width="8" height="8" fill="none" stroke="#173d55" stroke-width="0.65"/>
+<line x1="306" y1="400.89" x2="566" y2="400.89" stroke="#b9c5cb" stroke-width="0.5" />
+<text x="310" y="415.89" font-family="Arial, sans-serif" font-size="8" font-weight="normal" fill="#162737" xml:space="preserve">Двусторонний скотч</text>
+<rect x="524" y="409.89" width="8" height="8" fill="none" stroke="#173d55" stroke-width="0.65"/>
+<line x1="306" y1="421.89" x2="566" y2="421.89" stroke="#b9c5cb" stroke-width="0.5" />
+<text x="310" y="436.89" font-family="Arial, sans-serif" font-size="8" font-weight="normal" fill="#162737" xml:space="preserve">Верёвка / шнур</text>
+<rect x="524" y="430.89" width="8" height="8" fill="none" stroke="#173d55" stroke-width="0.65"/>
+<line x1="306" y1="442.89" x2="566" y2="442.89" stroke="#b9c5cb" stroke-width="0.5" />
+<text x="310" y="457.89" font-family="Arial, sans-serif" font-size="8" font-weight="normal" fill="#162737" xml:space="preserve">Люверсы / крепления</text>
+<rect x="524" y="451.89" width="8" height="8" fill="none" stroke="#173d55" stroke-width="0.65"/>
+<line x1="306" y1="463.89" x2="566" y2="463.89" stroke="#b9c5cb" stroke-width="0.5" />
+<text x="310" y="478.89" font-family="Arial, sans-serif" font-size="8" font-weight="normal" fill="#162737" xml:space="preserve">Перчатки</text>
+<rect x="524" y="472.89" width="8" height="8" fill="none" stroke="#173d55" stroke-width="0.65"/>
+<line x1="306" y1="484.89" x2="566" y2="484.89" stroke="#b9c5cb" stroke-width="0.5" />
+<text x="310" y="499.89" font-family="Arial, sans-serif" font-size="8" font-weight="normal" fill="#162737" xml:space="preserve">Запасной крепёж</text>
+<rect x="524" y="493.89" width="8" height="8" fill="none" stroke="#173d55" stroke-width="0.65"/>
+<line x1="306" y1="505.89" x2="566" y2="505.89" stroke="#b9c5cb" stroke-width="0.5" />
+<text x="310" y="520.89" font-family="Arial, sans-serif" font-size="8" font-weight="normal" fill="#162737" xml:space="preserve">Другое</text>
+<rect x="524" y="514.89" width="8" height="8" fill="none" stroke="#173d55" stroke-width="0.65"/>
+<line x1="306" y1="526.89" x2="566" y2="526.89" stroke="#b9c5cb" stroke-width="0.5" />
+<text x="29" y="566.89" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#162737" xml:space="preserve">Собрал / дата</text>
+<line x1="100" y1="568.89" x2="284" y2="568.89" stroke="#536573" stroke-width="0.5" />
+<text x="306" y="566.89" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#162737" xml:space="preserve">Проверил погрузку / дата</text>
+<line x1="433" y1="568.89" x2="566" y2="568.89" stroke="#536573" stroke-width="0.5" />
+<text x="29" y="589.89" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#162737" xml:space="preserve">Примечания / особенности площадки</text>
+<line x1="202" y1="591.89" x2="566" y2="591.89" stroke="#536573" stroke-width="0.5" />
+<text x="29" y="610.89" font-family="Arial, sans-serif" font-size="7" font-weight="normal" fill="#536573" xml:space="preserve">Перед выездом проверьте комплектность конструкций, креплений и материалов под площадку.</text>
+</svg>
