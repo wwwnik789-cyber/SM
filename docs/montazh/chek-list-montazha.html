@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Чек-лист подготовки к монтажу</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#e7ecf0;color:#162737;font:14px Arial,sans-serif}.toolbar{max-width:190mm;margin:16px auto;display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:0 4px}.toolbar button{border:0;border-radius:5px;padding:10px 18px;background:#163c55;color:#fff;font-weight:bold;cursor:pointer}.toolbar span{color:#435563;font-size:13px}.page{width:210mm;min-height:297mm;margin:0 auto 20px;padding:10mm;background:white;box-shadow:0 3px 16px #182c3b26}h1{margin:0;font-size:21px;letter-spacing:.02em}header{display:flex;align-items:end;justify-content:space-between;border-bottom:2px solid #173d55;padding-bottom:2mm}.tag{font-size:11px;color:#536573;font-weight:bold;letter-spacing:.06em}.details{display:grid;grid-template-columns:1fr 1fr;gap:1.3mm 5mm;margin:3mm 0}.field{display:flex;align-items:baseline;gap:2mm;min-width:0}.field label{white-space:nowrap;font-size:11px;font-weight:bold}.field input{width:100%;min-width:0;border:0;border-bottom:1px solid #89959c;border-radius:0;font:12px Arial;padding:2px 1px;background:transparent}.field input:focus,.editable:focus{outline:1px solid #58809a}.instructions{font-size:10px;color:#4e5d66;margin:2mm 0}.section-title{margin:2.5mm 0 0;background:#e5edf1;border-left:3px solid #173d55;padding:1.3mm 2mm;font-size:12px;font-weight:bold;text-transform:uppercase}table{border-collapse:collapse;table-layout:fixed;width:100%;font-size:11px}th,td{border-bottom:1px solid #c2cbd0;padding:1mm 1.5mm;height:6.1mm;text-align:left}th{font-size:9px;color:#435563;font-weight:bold}th.check,td.check{width:17mm;text-align:center;padding:0}th.qty,td.qty{width:13mm;text-align:center}td input[type=text]{width:100%;border:0;background:transparent;font:11px Arial;outline-offset:-1px}input[type=checkbox]{width:3.8mm;height:3.8mm;margin:0;vertical-align:middle;accent-color:#173d55}.lists{display:grid;grid-template-columns:1fr 1fr;gap:4mm}.lists th.check,.lists td.check{width:14mm}.lists th,.lists td{height:6mm}.footer{display:grid;grid-template-columns:1fr 1fr;gap:5mm;margin-top:3mm}.footer .field label{font-size:10px}.note{font-size:9px;color:#536573;margin-top:2mm}
+@page{size:A4 portrait;margin:0}@media print{body{background:white}.toolbar{display:none}.page{margin:0;box-shadow:none;min-height:0;height:297mm;break-after:avoid}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}input[type=checkbox]{appearance:none;border:1px solid #283e4b;border-radius:0}input[type=checkbox]:checked:after{content:'✓';display:block;font-size:12px;line-height:3mm;text-align:center}}
+@media screen and (max-width:800px){body{overflow-x:auto}.toolbar{width:190mm}.page{margin-left:0}}
+</style>
+</head><body>
+<div class="toolbar"><button onclick="window.print()">Печать / сохранить в PDF</button><span>Заполните поля и отметьте нужное перед печатью или распечатайте пустой бланк.</span></div>
+<main class="page">
+<header><h1>ЧЕК-ЛИСТ ПОДГОТОВКИ К МОНТАЖУ</h1><div class="tag">SM PRODUCTION</div></header>
+<div class="details">
+<div class="field"><label for="client">Клиент</label><input id="client" type="text"></div><div class="field"><label for="venue">Площадка / адрес</label><input id="venue" type="text"></div>
+<div class="field"><label for="start">Дата начала монтажа</label><input id="start" type="text"></div><div class="field"><label for="deadline">Окончание: дата и время (дедлайн)</label><input id="deadline" type="text"></div>
+<div class="field"><label for="manager">Ответственный за монтаж / телефон</label><input id="manager" type="text"></div><div class="field"><label for="contact">Контакт на площадке / телефон</label><input id="contact" type="text"></div>
+</div>
+<div class="instructions">Отмечайте отдельно после сборки и погрузки. Ненужные позиции зачеркните; количество и расположение конструкций укажите для объекта.</div>
+<div class="section-title">1. Рекламные конструкции и их расположение</div>
+<table aria-label="Рекламные конструкции"><colgroup><col style="width:31%"><col><col style="width:13mm"><col style="width:17mm"><col style="width:17mm"></colgroup><thead><tr><th>Конструкция</th><th>Расположение на площадке</th><th class="qty">Кол-во</th><th class="check">Собрано</th><th class="check">Погружено</th></tr></thead><tbody id="constructions"></tbody></table>
+<div class="lists"><section><div class="section-title">2. Инструменты</div><table aria-label="Инструменты"><thead><tr><th>Позиция</th><th class="check">Собрано</th><th class="check">Погружено</th></tr></thead><tbody id="tools"></tbody></table></section><section><div class="section-title">3. Расходники и крепёж</div><table aria-label="Расходники"><thead><tr><th>Позиция</th><th class="check">Собрано</th><th class="check">Погружено</th></tr></thead><tbody id="supplies"></tbody></table></section></div>
+<div class="footer"><div class="field"><label for="packed">Собрал / дата</label><input id="packed" type="text"></div><div class="field"><label for="loaded">Проверил погрузку / дата</label><input id="loaded" type="text"></div></div>
+<div class="field" style="margin-top:2mm"><label for="notes">Примечания / особенности площадки</label><input id="notes" type="text"></div>
+<div class="note">Перед выездом проверьте комплектность конструкций, креплений и дополнительных материалов под конкретную площадку.</div>
+</main>
+<script>
+const constructions=['Пресс-волл','Баннерная конструкция','Стенд','Таблички / указатели','Другая конструкция','Другая конструкция'];
+const tools=['Шуруповёрт / аккумуляторы','Зарядное устройство','Биты / свёрла','Рулетка','Уровень','Нож / ножницы','Удлинитель','Лестница / стремянка','Другое'];
+const supplies=['Саморезы / дюбели','Стяжки','Скотч','Двусторонний скотч','Верёвка / шнур','Люверсы / крепления','Перчатки','Запасной крепёж','Другое'];
+function check(label){let td=document.createElement('td');td.className='check';let x=document.createElement('input');x.type='checkbox';x.setAttribute('aria-label',label);td.append(x);return td}
+function text(value,label){let td=document.createElement('td'), x=document.createElement('input');x.type='text';x.value=value;x.setAttribute('aria-label',label);td.append(x);return td}
+for(const [i,name] of constructions.entries()){let r=document.createElement('tr');r.append(text(name,'Конструкция '+(i+1)),text('','Расположение: '+name),text('','Количество: '+name),check(name+': собрано'),check(name+': погружено'));document.querySelector('#constructions').append(r)}
+for(const [id,items] of [['tools',tools],['supplies',supplies]]) for(const [i,name] of items.entries()){let r=document.createElement('tr');r.append(text(name,'Позиция '+(i+1)),check(name+': собрано'),check(name+': погружено'));document.getElementById(id).append(r)}
+</script></body></html>
