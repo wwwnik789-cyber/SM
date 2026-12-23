@@ -63,6 +63,20 @@ export default function PortfolioDetail() {
           ))}
         </div>
 
+        {p.gallery?.length > 0 && (
+          <section className="mt-14" aria-labelledby="case-gallery-title">
+            <h2 id="case-gallery-title" className="display-h text-3xl font-bold">Фотографии проекта</h2>
+            <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {p.gallery.map((photo) => (
+                <figure key={photo.src} className="overflow-hidden rounded-2xl border border-line bg-card">
+                  <img src={photo.src} alt={photo.alt} loading="lazy" className="h-80 w-full object-cover" />
+                  <figcaption className="px-4 py-3 text-sm text-mut">{photo.alt}</figcaption>
+                </figure>
+              ))}
+            </div>
+          </section>
+        )}
+
         <div className="mt-14 flex flex-wrap items-center justify-between gap-6 border-t border-line pt-10">
           <div>
             <p className="text-sm text-mut">Следующий кейс</p>
