@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="297mm" height="210mm" viewBox="0 0 297 210">
+<title>Шаблон страницы проекта — А4 горизонтальный</title>
+<desc>Редактируемый текст и отдельные группы. Размеры в миллиметрах. Прямоугольники изображений — направляющие, не маски.</desc>
+<g id="fon" inkscape:label="01 Фон"><rect width="297" height="210" fill="#f5f3ee"/><rect x="0" y="0" width="297" height="37" fill="#151515"/><rect x="0" y="37" width="297" height="1" fill="#d4a027"/><rect x="0" y="199" width="297" height="11" fill="#151515"/></g>
+<g id="shapka" inkscape:label="02 Заголовок и контакты" font-family="Arial, sans-serif">
+ <text x="12" y="12" font-size="4" font-weight="bold" fill="#d4a027" letter-spacing="0.5">ПРОЕКТ · ПРЕЗЕНТАЦИЯ</text>
+ <text x="12" y="27" font-size="10" font-weight="bold" fill="#ffffff">НАЗВАНИЕ ПРОЕКТА</text>
+ <text x="285" y="13" text-anchor="end" font-size="4.2" font-weight="bold" fill="#ffffff">SM PRODUCTION</text>
+ <text x="285" y="21" text-anchor="end" font-size="2.7" fill="#c5c1b9">МЕСТО ДЛЯ ЛОГОТИПА</text>
+ <text x="285" y="29" text-anchor="end" font-size="2.6" fill="#d4a027">ОФОРМЛЕНИЕ · ПРОИЗВОДСТВО · МОНТАЖ</text>
+</g>
+<g id="osnovnoe-izobrazhenie" inkscape:label="03 Место для главного визуала">
+ <rect x="12" y="48" width="170" height="112" rx="2" fill="#e7e3db" stroke="#c2bcb0" stroke-width="0.4" stroke-dasharray="2 1"/>
+ <path d="M94 99h6v7h-6z M95 104l1.5-2 1.2 1.5 1.4-1.8" fill="none" stroke="#969084" stroke-width="0.5"/>
+ <text x="97" y="113" text-anchor="middle" font-family="Arial, sans-serif" font-size="3.4" fill="#706b62">ОСНОВНОЙ ВИЗУАЛ / ФОТО</text>
+ <text x="97" y="119" text-anchor="middle" font-family="Arial, sans-serif" font-size="2.6" fill="#918a7e">170 × 112 мм · замените изображением</text>
+</g>
+<g id="dopolnitelnye-izobrazheniya" inkscape:label="04 Места для превью" font-family="Arial, sans-serif">
+ <rect x="189" y="48" width="96" height="52" rx="2" fill="#e7e3db" stroke="#c2bcb0" stroke-width="0.4" stroke-dasharray="2 1"/>
+ <text x="237" y="73" text-anchor="middle" font-size="3.2" fill="#706b62">ПРЕВЬЮ МАКЕТА</text>
+ <text x="237" y="79" text-anchor="middle" font-size="2.5" fill="#918a7e">96 × 52 мм</text>
+ <rect x="189" y="108" width="96" height="52" rx="2" fill="#e7e3db" stroke="#c2bcb0" stroke-width="0.4" stroke-dasharray="2 1"/>
+ <text x="237" y="133" text-anchor="middle" font-size="3.2" fill="#706b62">ДЕТАЛЬ / ЧЕРТЁЖ / ФОТО</text>
+ <text x="237" y="139" text-anchor="middle" font-size="2.5" fill="#918a7e">96 × 52 мм</text>
+</g>
+<g id="opisanie" inkscape:label="05 Информация о проекте" font-family="Arial, sans-serif">
+ <rect x="12" y="170" width="1.2" height="19" fill="#d4a027"/>
+ <text x="17" y="174" font-size="2.6" font-weight="bold" fill="#987017" letter-spacing="0.25">О ПРОЕКТЕ</text>
+ <text x="17" y="181" font-size="3.2" fill="#272727">Краткое описание задачи и решения.</text>
+ <text x="17" y="187" font-size="3.2" fill="#272727">Материалы, размеры или особенности проекта.</text>
+ <text x="189" y="174" font-size="2.6" font-weight="bold" fill="#987017" letter-spacing="0.25">ДЕТАЛИ</text>
+ <text x="189" y="181" font-size="3" fill="#272727">Клиент: _____________________</text>
+ <text x="189" y="187" font-size="3" fill="#272727">Площадка / дата: ______________</text>
+</g>
+<g id="futer" inkscape:label="06 Контакты" font-family="Arial, sans-serif" font-size="2.8" fill="#f5f3ee">
+ <text x="12" y="206">+7 495 799-00-19</text>
+ <text x="86" y="206">sm-production.ru</text>
+ <text x="161" y="206">@sm_production</text>
+ <text x="285" y="206" text-anchor="end" fill="#d4a027">01</text>
+</g>
+</svg>
