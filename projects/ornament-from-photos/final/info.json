@@ -1,0 +1,18 @@
+{
+  "source": "Otvzn7FpOVleIIXKMbSrIMl-U5y74RxgI1d4iGVnnct78Qs9U8OGOEISvdBeUfD0pgtTtCJEkFSuB1IgA-jrr_03.jpg",
+  "dims_mm": [
+    110.0,
+    107.5,
+    14.94
+  ],
+  "grid": [
+    220,
+    215
+  ],
+  "vertices": 77994,
+  "faces": 155984,
+  "watertight": true,
+  "is_winding_consistent": true,
+  "components": 1,
+  "holes_detected_regions": 0
+}
